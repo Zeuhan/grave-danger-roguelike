@@ -1,0 +1,2146 @@
+{
+  "deck_meta": {
+    "name": "Grave Danger",
+    "product": "Starter Commander Decks 2022 (SCD)",
+    "release_year": 2022,
+    "format": "Commander / EDH",
+    "commander": "Gisa and Geralf",
+    "color_identity": [
+      "U",
+      "B"
+    ],
+    "theme": "Zombie tribal con recursión desde el cementerio (mill + reanimar)",
+    "strategy_summary": "Los hermanos Gisa (negro, sacrificio/reanimar) y Geralf (azul, mill/control) lideran un mazo de Zombis que llena su propio cementerio para luego reciclarlo. Plan de juego: 1) desplegar lores zombis; 2) molerse cartas con Geralf y efectos de mill; 3) lanzar zombis directamente del cementerio (Gisa) o reanimarlos en masa (Zombie Apocalypse, Necromantic Selection, Gravespawn Sovereign); 4) cerrar con drenaje (Gray Merchant, Vengeful Dead, Lotleth Giant) o ataques con menace/intimidate.",
+    "total_cards": 100,
+    "composition": {
+      "commander": 1,
+      "creatures": 29,
+      "planeswalkers": 1,
+      "instants": 5,
+      "sorceries": 12,
+      "artifacts": 9,
+      "enchantments": 4,
+      "lands": 39
+    },
+    "tribal_tags_legend": {
+      "lord": "Buffea/da habilidades a otros Zombis",
+      "etb_value": "Valor al entrar al campo",
+      "ltb_value": "Valor al salir del campo (death triggers, etc.)",
+      "self_mill": "Llena tu propio cementerio",
+      "opponent_mill": "Mila al oponente",
+      "reanimate": "Devuelve criaturas del cementerio al campo",
+      "graveyard_cast": "Lanza desde el cementerio",
+      "token_maker": "Crea tokens de Zombi",
+      "drain": "Daño/pérdida de vida directa",
+      "removal": "Destruye/exilia/contrarresta",
+      "ramp": "Mana adicional",
+      "card_draw": "Robo de cartas",
+      "board_wipe": "Daña/destruye múltiples criaturas",
+      "sac_outlet": "Permite sacrificar criaturas",
+      "anthem": "Buff estático a tropas",
+      "evasion": "Volar, intimidate, menace, etc."
+    }
+  },
+  "cards": [
+    {
+      "name": "Gisa and Geralf",
+      "qty": 1,
+      "mana_cost": "{1}{U}{B}",
+      "cmc": 3,
+      "type_line": "Legendary Creature — Human Wizard",
+      "pt": "4/4",
+      "color_identity": [
+        "U",
+        "B"
+      ],
+      "oracle": "When Gisa and Geralf enters, mill four cards.\nOnce during each of your turns, you may cast a Zombie creature spell from your graveyard.",
+      "role": "commander",
+      "tags": [
+        "self_mill",
+        "graveyard_cast"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "4d8fd87c-caf7-402e-b543-e35ba3007bcb",
+      "scryfall_uri": "https://scryfall.com/card/scd/3/gisa-and-geralf?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/4/d/4d8fd87c-caf7-402e-b543-e35ba3007bcb.jpg?1683836591",
+        "normal": "https://cards.scryfall.io/normal/front/4/d/4d8fd87c-caf7-402e-b543-e35ba3007bcb.jpg?1683836591",
+        "large": "https://cards.scryfall.io/large/front/4/d/4d8fd87c-caf7-402e-b543-e35ba3007bcb.jpg?1683836591",
+        "png": "https://cards.scryfall.io/png/front/4/d/4d8fd87c-caf7-402e-b543-e35ba3007bcb.png?1683836591",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/4/d/4d8fd87c-caf7-402e-b543-e35ba3007bcb.jpg?1683836591",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/4/d/4d8fd87c-caf7-402e-b543-e35ba3007bcb.jpg?1683836591"
+      }
+    },
+    {
+      "name": "Champion of the Perished",
+      "qty": 1,
+      "mana_cost": "{B}",
+      "cmc": 1,
+      "type_line": "Creature — Zombie Berserker",
+      "pt": "1/1",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Whenever another Zombie you control enters, put a +1/+1 counter on this creature.",
+      "role": "creature",
+      "tags": [
+        "scaling_threat"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "7bd59747-57f7-4ed1-baca-c36cb924d303",
+      "scryfall_uri": "https://scryfall.com/card/scd/71/champion-of-the-perished?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/7/b/7bd59747-57f7-4ed1-baca-c36cb924d303.jpg?1674674593",
+        "normal": "https://cards.scryfall.io/normal/front/7/b/7bd59747-57f7-4ed1-baca-c36cb924d303.jpg?1674674593",
+        "large": "https://cards.scryfall.io/large/front/7/b/7bd59747-57f7-4ed1-baca-c36cb924d303.jpg?1674674593",
+        "png": "https://cards.scryfall.io/png/front/7/b/7bd59747-57f7-4ed1-baca-c36cb924d303.png?1674674593",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/7/b/7bd59747-57f7-4ed1-baca-c36cb924d303.jpg?1674674593",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/7/b/7bd59747-57f7-4ed1-baca-c36cb924d303.jpg?1674674593"
+      }
+    },
+    {
+      "name": "Lazotep Reaver",
+      "qty": 1,
+      "mana_cost": "{B}",
+      "cmc": 1,
+      "type_line": "Creature — Zombie",
+      "pt": "2/1",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "When this creature enters, amass Zombies 1. (Put a +1/+1 counter on an Army you control. It's also a Zombie. If you don't control an Army, create a 0/0 black Zombie Army creature token first.)",
+      "role": "creature",
+      "tags": [
+        "token_maker",
+        "amass"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "8eebe9a9-b25e-4cf6-a438-cbf794d9c791",
+      "scryfall_uri": "https://scryfall.com/card/scd/83/lazotep-reaver?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/8/e/8eebe9a9-b25e-4cf6-a438-cbf794d9c791.jpg?1674674702",
+        "normal": "https://cards.scryfall.io/normal/front/8/e/8eebe9a9-b25e-4cf6-a438-cbf794d9c791.jpg?1674674702",
+        "large": "https://cards.scryfall.io/large/front/8/e/8eebe9a9-b25e-4cf6-a438-cbf794d9c791.jpg?1674674702",
+        "png": "https://cards.scryfall.io/png/front/8/e/8eebe9a9-b25e-4cf6-a438-cbf794d9c791.png?1674674702",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/8/e/8eebe9a9-b25e-4cf6-a438-cbf794d9c791.jpg?1674674702",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/8/e/8eebe9a9-b25e-4cf6-a438-cbf794d9c791.jpg?1674674702"
+      }
+    },
+    {
+      "name": "Mire Triton",
+      "qty": 1,
+      "mana_cost": "{U}{B}",
+      "cmc": 2,
+      "type_line": "Creature — Zombie Merfolk",
+      "pt": "1/3",
+      "color_identity": [
+        "U",
+        "B"
+      ],
+      "oracle": "Deathtouch\nWhen this creature enters, mill two cards and you gain 2 life. (To mill a card, put the top card of your library into your graveyard.)",
+      "role": "creature",
+      "tags": [
+        "etb_value",
+        "self_mill",
+        "removal"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "56d7e5fa-6521-4a00-afa5-de8867a1192e",
+      "scryfall_uri": "https://scryfall.com/card/scd/92/mire-triton?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/5/6/56d7e5fa-6521-4a00-afa5-de8867a1192e.jpg?1674674784",
+        "normal": "https://cards.scryfall.io/normal/front/5/6/56d7e5fa-6521-4a00-afa5-de8867a1192e.jpg?1674674784",
+        "large": "https://cards.scryfall.io/large/front/5/6/56d7e5fa-6521-4a00-afa5-de8867a1192e.jpg?1674674784",
+        "png": "https://cards.scryfall.io/png/front/5/6/56d7e5fa-6521-4a00-afa5-de8867a1192e.png?1674674784",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/5/6/56d7e5fa-6521-4a00-afa5-de8867a1192e.jpg?1674674784",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/5/6/56d7e5fa-6521-4a00-afa5-de8867a1192e.jpg?1674674784"
+      }
+    },
+    {
+      "name": "Undead Augur",
+      "qty": 1,
+      "mana_cost": "{B}{B}",
+      "cmc": 2,
+      "type_line": "Creature — Zombie Wizard",
+      "pt": "2/2",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Whenever this creature or another Zombie you control dies, you draw a card and you lose 1 life.",
+      "role": "creature",
+      "tags": [
+        "card_draw",
+        "death_trigger"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "ee44589e-2c10-43d6-8151-84b34986e35b",
+      "scryfall_uri": "https://scryfall.com/card/scd/114/undead-augur?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/e/e/ee44589e-2c10-43d6-8151-84b34986e35b.jpg?1674674971",
+        "normal": "https://cards.scryfall.io/normal/front/e/e/ee44589e-2c10-43d6-8151-84b34986e35b.jpg?1674674971",
+        "large": "https://cards.scryfall.io/large/front/e/e/ee44589e-2c10-43d6-8151-84b34986e35b.jpg?1674674971",
+        "png": "https://cards.scryfall.io/png/front/e/e/ee44589e-2c10-43d6-8151-84b34986e35b.png?1674674971",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/e/e/ee44589e-2c10-43d6-8151-84b34986e35b.jpg?1674674971",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/e/e/ee44589e-2c10-43d6-8151-84b34986e35b.jpg?1674674971"
+      }
+    },
+    {
+      "name": "Withered Wretch",
+      "qty": 1,
+      "mana_cost": "{B}{B}",
+      "cmc": 2,
+      "type_line": "Creature — Zombie Cleric",
+      "pt": "2/2",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "{1}: Exile target card from a graveyard.",
+      "role": "creature",
+      "tags": [
+        "graveyard_hate"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "f5ec82d7-b29f-4e38-833d-f9943ecfaec1",
+      "scryfall_uri": "https://scryfall.com/card/scd/120/withered-wretch?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/f/5/f5ec82d7-b29f-4e38-833d-f9943ecfaec1.jpg?1673561034",
+        "normal": "https://cards.scryfall.io/normal/front/f/5/f5ec82d7-b29f-4e38-833d-f9943ecfaec1.jpg?1673561034",
+        "large": "https://cards.scryfall.io/large/front/f/5/f5ec82d7-b29f-4e38-833d-f9943ecfaec1.jpg?1673561034",
+        "png": "https://cards.scryfall.io/png/front/f/5/f5ec82d7-b29f-4e38-833d-f9943ecfaec1.png?1673561034",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/f/5/f5ec82d7-b29f-4e38-833d-f9943ecfaec1.jpg?1673561034",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/f/5/f5ec82d7-b29f-4e38-833d-f9943ecfaec1.jpg?1673561034"
+      }
+    },
+    {
+      "name": "Cemetery Reaper",
+      "qty": 1,
+      "mana_cost": "{1}{B}{B}",
+      "cmc": 3,
+      "type_line": "Creature — Zombie",
+      "pt": "2/2",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Other Zombie creatures you control get +1/+1.\n{2}{B}, {T}: Exile target creature card from a graveyard. Create a 2/2 black Zombie creature token.",
+      "role": "creature",
+      "tags": [
+        "lord",
+        "token_maker",
+        "graveyard_hate"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "82daa7af-2621-4b5b-8828-cab382a9f27c",
+      "scryfall_uri": "https://scryfall.com/card/scd/70/cemetery-reaper?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/8/2/82daa7af-2621-4b5b-8828-cab382a9f27c.jpg?1674674583",
+        "normal": "https://cards.scryfall.io/normal/front/8/2/82daa7af-2621-4b5b-8828-cab382a9f27c.jpg?1674674583",
+        "large": "https://cards.scryfall.io/large/front/8/2/82daa7af-2621-4b5b-8828-cab382a9f27c.jpg?1674674583",
+        "png": "https://cards.scryfall.io/png/front/8/2/82daa7af-2621-4b5b-8828-cab382a9f27c.png?1674674583",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/8/2/82daa7af-2621-4b5b-8828-cab382a9f27c.jpg?1674674583",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/8/2/82daa7af-2621-4b5b-8828-cab382a9f27c.jpg?1674674583"
+      }
+    },
+    {
+      "name": "Diregraf Captain",
+      "qty": 1,
+      "mana_cost": "{U}{B}",
+      "cmc": 2,
+      "type_line": "Creature — Zombie Soldier",
+      "pt": "2/2",
+      "color_identity": [
+        "U",
+        "B"
+      ],
+      "oracle": "Deathtouch\nOther Zombie creatures you control get +1/+1.\nWhenever another Zombie you control dies, target opponent loses 1 life.",
+      "role": "creature",
+      "tags": [
+        "lord",
+        "drain"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "1e2071f5-c4d1-433b-9688-0227e8a289e9",
+      "scryfall_uri": "https://scryfall.com/card/scd/224/diregraf-captain?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/1/e/1e2071f5-c4d1-433b-9688-0227e8a289e9.jpg?1674675825",
+        "normal": "https://cards.scryfall.io/normal/front/1/e/1e2071f5-c4d1-433b-9688-0227e8a289e9.jpg?1674675825",
+        "large": "https://cards.scryfall.io/large/front/1/e/1e2071f5-c4d1-433b-9688-0227e8a289e9.jpg?1674675825",
+        "png": "https://cards.scryfall.io/png/front/1/e/1e2071f5-c4d1-433b-9688-0227e8a289e9.png?1674675825",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/1/e/1e2071f5-c4d1-433b-9688-0227e8a289e9.jpg?1674675825",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/1/e/1e2071f5-c4d1-433b-9688-0227e8a289e9.jpg?1674675825"
+      }
+    },
+    {
+      "name": "Fleshbag Marauder",
+      "qty": 1,
+      "mana_cost": "{2}{B}",
+      "cmc": 3,
+      "type_line": "Creature — Zombie Warrior",
+      "pt": "3/1",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "When this creature enters, each player sacrifices a creature of their choice.",
+      "role": "creature",
+      "tags": [
+        "edict",
+        "removal"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "84c7bed8-5f79-4f59-b7dc-f17167c140de",
+      "scryfall_uri": "https://scryfall.com/card/scd/78/fleshbag-marauder?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/8/4/84c7bed8-5f79-4f59-b7dc-f17167c140de.jpg?1674674656",
+        "normal": "https://cards.scryfall.io/normal/front/8/4/84c7bed8-5f79-4f59-b7dc-f17167c140de.jpg?1674674656",
+        "large": "https://cards.scryfall.io/large/front/8/4/84c7bed8-5f79-4f59-b7dc-f17167c140de.jpg?1674674656",
+        "png": "https://cards.scryfall.io/png/front/8/4/84c7bed8-5f79-4f59-b7dc-f17167c140de.png?1674674656",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/8/4/84c7bed8-5f79-4f59-b7dc-f17167c140de.jpg?1674674656",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/8/4/84c7bed8-5f79-4f59-b7dc-f17167c140de.jpg?1674674656"
+      }
+    },
+    {
+      "name": "Gleaming Overseer",
+      "qty": 1,
+      "mana_cost": "{1}{U}{B}",
+      "cmc": 3,
+      "type_line": "Creature — Zombie",
+      "pt": "2/3",
+      "color_identity": [
+        "U",
+        "B"
+      ],
+      "oracle": "When this creature enters, amass Zombies 1. (Put a +1/+1 counter on an Army you control. It's also a Zombie. If you don't control an Army, create a 0/0 black Zombie Army creature token first.)\nZombie tokens you control have hexproof and menace.",
+      "role": "creature",
+      "tags": [
+        "lord",
+        "evasion",
+        "protection"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "fcfcc1b5-e59e-4741-a573-1e05fb40dfe1",
+      "scryfall_uri": "https://scryfall.com/card/scd/229/gleaming-overseer?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/f/c/fcfcc1b5-e59e-4741-a573-1e05fb40dfe1.jpg?1674675859",
+        "normal": "https://cards.scryfall.io/normal/front/f/c/fcfcc1b5-e59e-4741-a573-1e05fb40dfe1.jpg?1674675859",
+        "large": "https://cards.scryfall.io/large/front/f/c/fcfcc1b5-e59e-4741-a573-1e05fb40dfe1.jpg?1674675859",
+        "png": "https://cards.scryfall.io/png/front/f/c/fcfcc1b5-e59e-4741-a573-1e05fb40dfe1.png?1674675859",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/f/c/fcfcc1b5-e59e-4741-a573-1e05fb40dfe1.jpg?1674675859",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/f/c/fcfcc1b5-e59e-4741-a573-1e05fb40dfe1.jpg?1674675859"
+      }
+    },
+    {
+      "name": "Liliana's Devotee",
+      "qty": 1,
+      "mana_cost": "{2}{B}",
+      "cmc": 3,
+      "type_line": "Creature — Zombie",
+      "pt": "3/2",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Zombies you control get +1/+0.\nAt the beginning of your end step, if a creature died this turn, you may pay {1}{B}. If you do, create a 2/2 black Zombie creature token.",
+      "role": "creature",
+      "tags": [
+        "token_maker"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "e5be825b-16ea-49eb-8ffa-79af40ce4f98",
+      "scryfall_uri": "https://scryfall.com/card/scd/85/lilianas-devotee?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/e/5/e5be825b-16ea-49eb-8ffa-79af40ce4f98.jpg?1674674720",
+        "normal": "https://cards.scryfall.io/normal/front/e/5/e5be825b-16ea-49eb-8ffa-79af40ce4f98.jpg?1674674720",
+        "large": "https://cards.scryfall.io/large/front/e/5/e5be825b-16ea-49eb-8ffa-79af40ce4f98.jpg?1674674720",
+        "png": "https://cards.scryfall.io/png/front/e/5/e5be825b-16ea-49eb-8ffa-79af40ce4f98.png?1674674720",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/e/5/e5be825b-16ea-49eb-8ffa-79af40ce4f98.jpg?1674674720",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/e/5/e5be825b-16ea-49eb-8ffa-79af40ce4f98.jpg?1674674720"
+      }
+    },
+    {
+      "name": "Liliana's Standard Bearer",
+      "qty": 1,
+      "mana_cost": "{2}{B}",
+      "cmc": 3,
+      "type_line": "Creature — Zombie",
+      "pt": "2/2",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Flash\nWhen this creature enters, draw X cards, where X is the number of creatures that died under your control this turn.",
+      "role": "creature",
+      "tags": [
+        "card_draw",
+        "etb_value"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "74a77fff-909a-4c6a-88b9-a403f5625135",
+      "scryfall_uri": "https://scryfall.com/card/scd/87/lilianas-standard-bearer?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/7/4/74a77fff-909a-4c6a-88b9-a403f5625135.jpg?1674674738",
+        "normal": "https://cards.scryfall.io/normal/front/7/4/74a77fff-909a-4c6a-88b9-a403f5625135.jpg?1674674738",
+        "large": "https://cards.scryfall.io/large/front/7/4/74a77fff-909a-4c6a-88b9-a403f5625135.jpg?1674674738",
+        "png": "https://cards.scryfall.io/png/front/7/4/74a77fff-909a-4c6a-88b9-a403f5625135.png?1674674738",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/7/4/74a77fff-909a-4c6a-88b9-a403f5625135.jpg?1674674738",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/7/4/74a77fff-909a-4c6a-88b9-a403f5625135.jpg?1674674738"
+      }
+    },
+    {
+      "name": "Lord of the Accursed",
+      "qty": 1,
+      "mana_cost": "{2}{B}",
+      "cmc": 3,
+      "type_line": "Creature — Zombie",
+      "pt": "2/3",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Other Zombies you control get +1/+1.\n{1}{B}, {T}: All Zombies gain menace until end of turn.",
+      "role": "creature",
+      "tags": [
+        "lord",
+        "evasion"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "bb4e5e8a-ce5d-48a8-99c8-e459c92552cb",
+      "scryfall_uri": "https://scryfall.com/card/scd/88/lord-of-the-accursed?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/b/b/bb4e5e8a-ce5d-48a8-99c8-e459c92552cb.jpg?1674674748",
+        "normal": "https://cards.scryfall.io/normal/front/b/b/bb4e5e8a-ce5d-48a8-99c8-e459c92552cb.jpg?1674674748",
+        "large": "https://cards.scryfall.io/large/front/b/b/bb4e5e8a-ce5d-48a8-99c8-e459c92552cb.jpg?1674674748",
+        "png": "https://cards.scryfall.io/png/front/b/b/bb4e5e8a-ce5d-48a8-99c8-e459c92552cb.png?1674674748",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/b/b/bb4e5e8a-ce5d-48a8-99c8-e459c92552cb.jpg?1674674748",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/b/b/bb4e5e8a-ce5d-48a8-99c8-e459c92552cb.jpg?1674674748"
+      }
+    },
+    {
+      "name": "Loyal Subordinate",
+      "qty": 1,
+      "mana_cost": "{2}{B}",
+      "cmc": 3,
+      "type_line": "Creature — Zombie",
+      "pt": "2/3",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Menace (This creature can't be blocked except by two or more creatures.)\nLieutenant — At the beginning of combat on your turn, if you control your commander, each opponent loses 3 life.",
+      "role": "creature",
+      "tags": [
+        "drain"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "5103b06e-df31-4f02-91f1-849c63ed210e",
+      "scryfall_uri": "https://scryfall.com/card/scd/90/loyal-subordinate?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/5/1/5103b06e-df31-4f02-91f1-849c63ed210e.jpg?1674674765",
+        "normal": "https://cards.scryfall.io/normal/front/5/1/5103b06e-df31-4f02-91f1-849c63ed210e.jpg?1674674765",
+        "large": "https://cards.scryfall.io/large/front/5/1/5103b06e-df31-4f02-91f1-849c63ed210e.jpg?1674674765",
+        "png": "https://cards.scryfall.io/png/front/5/1/5103b06e-df31-4f02-91f1-849c63ed210e.png?1674674765",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/5/1/5103b06e-df31-4f02-91f1-849c63ed210e.jpg?1674674765",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/5/1/5103b06e-df31-4f02-91f1-849c63ed210e.jpg?1674674765"
+      }
+    },
+    {
+      "name": "Midnight Reaper",
+      "qty": 1,
+      "mana_cost": "{2}{B}",
+      "cmc": 3,
+      "type_line": "Creature — Zombie Berserker",
+      "pt": "3/2",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Whenever a nontoken creature you control dies, this creature deals 1 damage to you and you draw a card.",
+      "role": "creature",
+      "tags": [
+        "card_draw",
+        "death_trigger"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "0dc376ef-6c79-4ff1-89ed-61001a6267cc",
+      "scryfall_uri": "https://scryfall.com/card/scd/91/midnight-reaper?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/0/d/0dc376ef-6c79-4ff1-89ed-61001a6267cc.jpg?1674674774",
+        "normal": "https://cards.scryfall.io/normal/front/0/d/0dc376ef-6c79-4ff1-89ed-61001a6267cc.jpg?1674674774",
+        "large": "https://cards.scryfall.io/large/front/0/d/0dc376ef-6c79-4ff1-89ed-61001a6267cc.jpg?1674674774",
+        "png": "https://cards.scryfall.io/png/front/0/d/0dc376ef-6c79-4ff1-89ed-61001a6267cc.png?1674674774",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/0/d/0dc376ef-6c79-4ff1-89ed-61001a6267cc.jpg?1674674774",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/0/d/0dc376ef-6c79-4ff1-89ed-61001a6267cc.jpg?1674674774"
+      }
+    },
+    {
+      "name": "Spark Reaper",
+      "qty": 1,
+      "mana_cost": "{3}{B}",
+      "cmc": 4,
+      "type_line": "Creature — Zombie",
+      "pt": "3/2",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "{3}, Sacrifice a creature or planeswalker: You gain 1 life and draw a card.",
+      "role": "creature",
+      "tags": [
+        "sac_outlet",
+        "drain",
+        "lifegain"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "53e1cff4-efc8-4479-bfe7-a0e4f1614d44",
+      "scryfall_uri": "https://scryfall.com/card/scd/109/spark-reaper?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/5/3/53e1cff4-efc8-4479-bfe7-a0e4f1614d44.jpg?1674674928",
+        "normal": "https://cards.scryfall.io/normal/front/5/3/53e1cff4-efc8-4479-bfe7-a0e4f1614d44.jpg?1674674928",
+        "large": "https://cards.scryfall.io/large/front/5/3/53e1cff4-efc8-4479-bfe7-a0e4f1614d44.jpg?1674674928",
+        "png": "https://cards.scryfall.io/png/front/5/3/53e1cff4-efc8-4479-bfe7-a0e4f1614d44.png?1674674928",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/5/3/53e1cff4-efc8-4479-bfe7-a0e4f1614d44.jpg?1674674928",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/5/3/53e1cff4-efc8-4479-bfe7-a0e4f1614d44.jpg?1674674928"
+      }
+    },
+    {
+      "name": "Unbreathing Horde",
+      "qty": 1,
+      "mana_cost": "{2}{B}{B}",
+      "cmc": 4,
+      "type_line": "Creature — Zombie",
+      "pt": "*/*",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "This creature enters with a +1/+1 counter on it for each other Zombie you control and each Zombie card in your graveyard.\nIf this creature would be dealt damage, prevent that damage and remove a +1/+1 counter from it.",
+      "role": "creature",
+      "tags": [
+        "scaling_threat",
+        "graveyard_payoff"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "9d656bd0-82e3-4261-b1bb-929beb87d172",
+      "scryfall_uri": "https://scryfall.com/card/scd/113/unbreathing-horde?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/9/d/9d656bd0-82e3-4261-b1bb-929beb87d172.jpg?1674674963",
+        "normal": "https://cards.scryfall.io/normal/front/9/d/9d656bd0-82e3-4261-b1bb-929beb87d172.jpg?1674674963",
+        "large": "https://cards.scryfall.io/large/front/9/d/9d656bd0-82e3-4261-b1bb-929beb87d172.jpg?1674674963",
+        "png": "https://cards.scryfall.io/png/front/9/d/9d656bd0-82e3-4261-b1bb-929beb87d172.png?1674674963",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/9/d/9d656bd0-82e3-4261-b1bb-929beb87d172.jpg?1674674963",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/9/d/9d656bd0-82e3-4261-b1bb-929beb87d172.jpg?1674674963"
+      }
+    },
+    {
+      "name": "Vizier of the Scorpion",
+      "qty": 1,
+      "mana_cost": "{3}{B}",
+      "cmc": 4,
+      "type_line": "Creature — Zombie Cleric",
+      "pt": "3/3",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "When this creature enters, amass Zombies 1. (Put a +1/+1 counter on an Army you control. It's also a Zombie. If you don't control an Army, create a 0/0 black Zombie Army creature token first.)\nZombie tokens you control have deathtouch.",
+      "role": "creature",
+      "tags": [
+        "token_maker",
+        "etb_value"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "db9beaff-8253-49d9-b57f-20b8cf14c802",
+      "scryfall_uri": "https://scryfall.com/card/scd/119/vizier-of-the-scorpion?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/d/b/db9beaff-8253-49d9-b57f-20b8cf14c802.jpg?1674675004",
+        "normal": "https://cards.scryfall.io/normal/front/d/b/db9beaff-8253-49d9-b57f-20b8cf14c802.jpg?1674675004",
+        "large": "https://cards.scryfall.io/large/front/d/b/db9beaff-8253-49d9-b57f-20b8cf14c802.jpg?1674675004",
+        "png": "https://cards.scryfall.io/png/front/d/b/db9beaff-8253-49d9-b57f-20b8cf14c802.png?1674675004",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/d/b/db9beaff-8253-49d9-b57f-20b8cf14c802.jpg?1674675004",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/d/b/db9beaff-8253-49d9-b57f-20b8cf14c802.jpg?1674675004"
+      }
+    },
+    {
+      "name": "Josu Vess, Lich Knight",
+      "qty": 1,
+      "mana_cost": "{2}{B}{B}",
+      "cmc": 4,
+      "type_line": "Legendary Creature — Zombie Knight",
+      "pt": "4/5",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Kicker {5}{B} (You may pay an additional {5}{B} as you cast this spell.)\nMenace\nWhen Josu Vess enters, if it was kicked, create eight 2/2 black Zombie Knight creature tokens with menace.",
+      "role": "creature",
+      "tags": [
+        "token_maker",
+        "evasion",
+        "wincon"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "4b7f57cc-3ce3-48fe-85aa-22df749f57e7",
+      "scryfall_uri": "https://scryfall.com/card/scd/82/josu-vess-lich-knight?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/4/b/4b7f57cc-3ce3-48fe-85aa-22df749f57e7.jpg?1674674694",
+        "normal": "https://cards.scryfall.io/normal/front/4/b/4b7f57cc-3ce3-48fe-85aa-22df749f57e7.jpg?1674674694",
+        "large": "https://cards.scryfall.io/large/front/4/b/4b7f57cc-3ce3-48fe-85aa-22df749f57e7.jpg?1674674694",
+        "png": "https://cards.scryfall.io/png/front/4/b/4b7f57cc-3ce3-48fe-85aa-22df749f57e7.png?1674674694",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/4/b/4b7f57cc-3ce3-48fe-85aa-22df749f57e7.jpg?1674674694",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/4/b/4b7f57cc-3ce3-48fe-85aa-22df749f57e7.jpg?1674674694"
+      }
+    },
+    {
+      "name": "Laboratory Drudge",
+      "qty": 1,
+      "mana_cost": "{3}{U}",
+      "cmc": 4,
+      "type_line": "Creature — Zombie",
+      "pt": "4/3",
+      "color_identity": [
+        "U"
+      ],
+      "oracle": "At the beginning of each end step, draw a card if you've cast a spell from a graveyard or activated an ability of a card in a graveyard this turn.",
+      "role": "creature",
+      "tags": [
+        "filtering"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "2a1a8e0c-b3ca-4da3-8a08-25e3048ca1a2",
+      "scryfall_uri": "https://scryfall.com/card/scd/56/laboratory-drudge?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/2/a/2a1a8e0c-b3ca-4da3-8a08-25e3048ca1a2.jpg?1674674458",
+        "normal": "https://cards.scryfall.io/normal/front/2/a/2a1a8e0c-b3ca-4da3-8a08-25e3048ca1a2.jpg?1674674458",
+        "large": "https://cards.scryfall.io/large/front/2/a/2a1a8e0c-b3ca-4da3-8a08-25e3048ca1a2.jpg?1674674458",
+        "png": "https://cards.scryfall.io/png/front/2/a/2a1a8e0c-b3ca-4da3-8a08-25e3048ca1a2.png?1674674458",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/2/a/2a1a8e0c-b3ca-4da3-8a08-25e3048ca1a2.jpg?1674674458",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/2/a/2a1a8e0c-b3ca-4da3-8a08-25e3048ca1a2.jpg?1674674458"
+      },
+      "note": "Verifica oracle text en Scryfall si lo usas para reglas estrictas; texto del precon SCD."
+    },
+    {
+      "name": "Vengeful Dead",
+      "qty": 1,
+      "mana_cost": "{3}{B}",
+      "cmc": 4,
+      "type_line": "Creature — Zombie",
+      "pt": "3/3",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Whenever this creature or another Zombie dies, each opponent loses 1 life.",
+      "role": "creature",
+      "tags": [
+        "drain",
+        "death_trigger"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "eb020ae5-4e51-4348-a013-f723996b8ad4",
+      "scryfall_uri": "https://scryfall.com/card/scd/117/vengeful-dead?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/e/b/eb020ae5-4e51-4348-a013-f723996b8ad4.jpg?1673561011",
+        "normal": "https://cards.scryfall.io/normal/front/e/b/eb020ae5-4e51-4348-a013-f723996b8ad4.jpg?1673561011",
+        "large": "https://cards.scryfall.io/large/front/e/b/eb020ae5-4e51-4348-a013-f723996b8ad4.jpg?1673561011",
+        "png": "https://cards.scryfall.io/png/front/e/b/eb020ae5-4e51-4348-a013-f723996b8ad4.png?1673561011",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/e/b/eb020ae5-4e51-4348-a013-f723996b8ad4.jpg?1673561011",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/e/b/eb020ae5-4e51-4348-a013-f723996b8ad4.jpg?1673561011"
+      }
+    },
+    {
+      "name": "Eternal Skylord",
+      "qty": 1,
+      "mana_cost": "{4}{U}",
+      "cmc": 5,
+      "type_line": "Creature — Zombie",
+      "pt": "3/4",
+      "color_identity": [
+        "U"
+      ],
+      "oracle": "When this creature enters, amass Zombies 2. (Put two +1/+1 counters on an Army you control. It's also a Zombie. If you don't control an Army, create a 0/0 black Zombie Army creature token first.)\nZombie tokens you control have flying.",
+      "role": "creature",
+      "tags": [
+        "lord",
+        "evasion"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "fbef216d-da79-4565-a6a3-adf0de8ee5eb",
+      "scryfall_uri": "https://scryfall.com/card/scd/49/eternal-skylord?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/f/b/fbef216d-da79-4565-a6a3-adf0de8ee5eb.jpg?1674674419",
+        "normal": "https://cards.scryfall.io/normal/front/f/b/fbef216d-da79-4565-a6a3-adf0de8ee5eb.jpg?1674674419",
+        "large": "https://cards.scryfall.io/large/front/f/b/fbef216d-da79-4565-a6a3-adf0de8ee5eb.jpg?1674674419",
+        "png": "https://cards.scryfall.io/png/front/f/b/fbef216d-da79-4565-a6a3-adf0de8ee5eb.png?1674674419",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/f/b/fbef216d-da79-4565-a6a3-adf0de8ee5eb.jpg?1674674419",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/f/b/fbef216d-da79-4565-a6a3-adf0de8ee5eb.jpg?1674674419"
+      }
+    },
+    {
+      "name": "Gray Merchant of Asphodel",
+      "qty": 1,
+      "mana_cost": "{3}{B}{B}",
+      "cmc": 5,
+      "type_line": "Creature — Zombie",
+      "pt": "2/4",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "When this creature enters, each opponent loses X life, where X is your devotion to black. You gain life equal to the life lost this way. (Each {B} in the mana costs of permanents you control counts toward your devotion to black.)",
+      "role": "creature",
+      "tags": [
+        "drain",
+        "lifegain",
+        "wincon"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "013ff2e6-07a6-48ec-a0f4-e933f748ad72",
+      "scryfall_uri": "https://scryfall.com/card/scd/80/gray-merchant-of-asphodel?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/0/1/013ff2e6-07a6-48ec-a0f4-e933f748ad72.jpg?1674674675",
+        "normal": "https://cards.scryfall.io/normal/front/0/1/013ff2e6-07a6-48ec-a0f4-e933f748ad72.jpg?1674674675",
+        "large": "https://cards.scryfall.io/large/front/0/1/013ff2e6-07a6-48ec-a0f4-e933f748ad72.jpg?1674674675",
+        "png": "https://cards.scryfall.io/png/front/0/1/013ff2e6-07a6-48ec-a0f4-e933f748ad72.png?1674674675",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/0/1/013ff2e6-07a6-48ec-a0f4-e933f748ad72.jpg?1674674675",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/0/1/013ff2e6-07a6-48ec-a0f4-e933f748ad72.jpg?1674674675"
+      }
+    },
+    {
+      "name": "Havengul Lich",
+      "qty": 1,
+      "mana_cost": "{3}{U}{B}",
+      "cmc": 5,
+      "type_line": "Legendary Creature — Zombie Wizard",
+      "pt": "4/4",
+      "color_identity": [
+        "U",
+        "B"
+      ],
+      "oracle": "{1}: You may cast target creature card in a graveyard this turn. When you cast it this turn, this creature gains all activated abilities of that card until end of turn.",
+      "role": "creature",
+      "tags": [
+        "graveyard_cast",
+        "engine"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "511f6b2f-b5a0-45e8-ae55-b869ca65dfd5",
+      "scryfall_uri": "https://scryfall.com/card/scd/231/havengul-lich?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/5/1/511f6b2f-b5a0-45e8-ae55-b869ca65dfd5.jpg?1674675875",
+        "normal": "https://cards.scryfall.io/normal/front/5/1/511f6b2f-b5a0-45e8-ae55-b869ca65dfd5.jpg?1674675875",
+        "large": "https://cards.scryfall.io/large/front/5/1/511f6b2f-b5a0-45e8-ae55-b869ca65dfd5.jpg?1674675875",
+        "png": "https://cards.scryfall.io/png/front/5/1/511f6b2f-b5a0-45e8-ae55-b869ca65dfd5.png?1674675875",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/5/1/511f6b2f-b5a0-45e8-ae55-b869ca65dfd5.jpg?1674675875",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/5/1/511f6b2f-b5a0-45e8-ae55-b869ca65dfd5.jpg?1674675875"
+      }
+    },
+    {
+      "name": "Geralf's Mindcrusher",
+      "qty": 1,
+      "mana_cost": "{4}{U}{U}",
+      "cmc": 6,
+      "type_line": "Creature — Zombie Giant",
+      "pt": "5/5",
+      "color_identity": [
+        "U"
+      ],
+      "oracle": "When this creature enters, target player mills five cards.\nUndying (When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)",
+      "role": "creature",
+      "tags": [
+        "opponent_mill",
+        "etb_value"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "53dcdb62-28d8-4981-8704-1de4309f76bb",
+      "scryfall_uri": "https://scryfall.com/card/scd/53/geralfs-mindcrusher?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/5/3/53dcdb62-28d8-4981-8704-1de4309f76bb.jpg?1673560424",
+        "normal": "https://cards.scryfall.io/normal/front/5/3/53dcdb62-28d8-4981-8704-1de4309f76bb.jpg?1673560424",
+        "large": "https://cards.scryfall.io/large/front/5/3/53dcdb62-28d8-4981-8704-1de4309f76bb.jpg?1673560424",
+        "png": "https://cards.scryfall.io/png/front/5/3/53dcdb62-28d8-4981-8704-1de4309f76bb.png?1673560424",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/5/3/53dcdb62-28d8-4981-8704-1de4309f76bb.jpg?1673560424",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/5/3/53dcdb62-28d8-4981-8704-1de4309f76bb.jpg?1673560424"
+      }
+    },
+    {
+      "name": "Gravespawn Sovereign",
+      "qty": 1,
+      "mana_cost": "{4}{B}{B}",
+      "cmc": 6,
+      "type_line": "Creature — Zombie Lord",
+      "pt": "3/3",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Tap five untapped Zombies you control: Put target creature card from a graveyard onto the battlefield under your control.",
+      "role": "creature",
+      "tags": [
+        "reanimate",
+        "engine"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "e1241a23-f2da-4920-9383-b5994d7160af",
+      "scryfall_uri": "https://scryfall.com/card/scd/79/gravespawn-sovereign?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/e/1/e1241a23-f2da-4920-9383-b5994d7160af.jpg?1674674666",
+        "normal": "https://cards.scryfall.io/normal/front/e/1/e1241a23-f2da-4920-9383-b5994d7160af.jpg?1674674666",
+        "large": "https://cards.scryfall.io/large/front/e/1/e1241a23-f2da-4920-9383-b5994d7160af.jpg?1674674666",
+        "png": "https://cards.scryfall.io/png/front/e/1/e1241a23-f2da-4920-9383-b5994d7160af.png?1674674666",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/e/1/e1241a23-f2da-4920-9383-b5994d7160af.jpg?1674674666",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/e/1/e1241a23-f2da-4920-9383-b5994d7160af.jpg?1674674666"
+      }
+    },
+    {
+      "name": "Vela the Night-Clad",
+      "qty": 1,
+      "mana_cost": "{3}{U}{B}",
+      "cmc": 5,
+      "type_line": "Legendary Creature — Eldrazi",
+      "pt": "3/4",
+      "color_identity": [
+        "U",
+        "B"
+      ],
+      "oracle": "Intimidate (This creature can't be blocked except by artifact creatures and/or creatures that share a color with it.)\nOther creatures you control have intimidate.\nWhenever Vela or another creature you control leaves the battlefield, each opponent loses 1 life.",
+      "role": "creature",
+      "tags": [
+        "evasion",
+        "drain",
+        "ltb_value"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "e84372fe-90a8-4910-a768-c13c7069c978",
+      "scryfall_uri": "https://scryfall.com/card/scd/256/vela-the-night-clad?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/e/8/e84372fe-90a8-4910-a768-c13c7069c978.jpg?1674676076",
+        "normal": "https://cards.scryfall.io/normal/front/e/8/e84372fe-90a8-4910-a768-c13c7069c978.jpg?1674676076",
+        "large": "https://cards.scryfall.io/large/front/e/8/e84372fe-90a8-4910-a768-c13c7069c978.jpg?1674676076",
+        "png": "https://cards.scryfall.io/png/front/e/8/e84372fe-90a8-4910-a768-c13c7069c978.png?1674676076",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/e/8/e84372fe-90a8-4910-a768-c13c7069c978.jpg?1674676076",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/e/8/e84372fe-90a8-4910-a768-c13c7069c978.jpg?1674676076"
+      }
+    },
+    {
+      "name": "Lotleth Giant",
+      "qty": 1,
+      "mana_cost": "{6}{B}",
+      "cmc": 7,
+      "type_line": "Creature — Zombie Giant",
+      "pt": "5/4",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Undergrowth — When this creature enters, it deals 1 damage to target opponent for each creature card in your graveyard.",
+      "role": "creature",
+      "tags": [
+        "drain",
+        "wincon",
+        "graveyard_payoff"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "c3a73aaf-3613-4ffb-ad04-3e22abe11937",
+      "scryfall_uri": "https://scryfall.com/card/scd/89/lotleth-giant?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/c/3/c3a73aaf-3613-4ffb-ad04-3e22abe11937.jpg?1674674757",
+        "normal": "https://cards.scryfall.io/normal/front/c/3/c3a73aaf-3613-4ffb-ad04-3e22abe11937.jpg?1674674757",
+        "large": "https://cards.scryfall.io/large/front/c/3/c3a73aaf-3613-4ffb-ad04-3e22abe11937.jpg?1674674757",
+        "png": "https://cards.scryfall.io/png/front/c/3/c3a73aaf-3613-4ffb-ad04-3e22abe11937.png?1674674757",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/c/3/c3a73aaf-3613-4ffb-ad04-3e22abe11937.jpg?1674674757",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/c/3/c3a73aaf-3613-4ffb-ad04-3e22abe11937.jpg?1674674757"
+      }
+    },
+    {
+      "name": "Overseer of the Damned",
+      "qty": 1,
+      "mana_cost": "{5}{B}{B}",
+      "cmc": 7,
+      "type_line": "Creature — Zombie",
+      "pt": "5/5",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Flying\nWhen this creature enters, you may destroy target creature.\nWhenever a nontoken creature an opponent controls dies, create a tapped 2/2 black Zombie creature token.",
+      "role": "creature",
+      "tags": [
+        "removal",
+        "token_maker",
+        "evasion"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "967f3962-482b-4080-bc65-3add0e34426b",
+      "scryfall_uri": "https://scryfall.com/card/scd/98/overseer-of-the-damned?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/9/6/967f3962-482b-4080-bc65-3add0e34426b.jpg?1674674834",
+        "normal": "https://cards.scryfall.io/normal/front/9/6/967f3962-482b-4080-bc65-3add0e34426b.jpg?1674674834",
+        "large": "https://cards.scryfall.io/large/front/9/6/967f3962-482b-4080-bc65-3add0e34426b.jpg?1674674834",
+        "png": "https://cards.scryfall.io/png/front/9/6/967f3962-482b-4080-bc65-3add0e34426b.png?1674674834",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/9/6/967f3962-482b-4080-bc65-3add0e34426b.jpg?1674674834",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/9/6/967f3962-482b-4080-bc65-3add0e34426b.jpg?1674674834"
+      }
+    },
+    {
+      "name": "Scourge of Nel Toth",
+      "qty": 1,
+      "mana_cost": "{5}{B}{B}",
+      "cmc": 7,
+      "type_line": "Creature — Zombie Demon",
+      "pt": "5/5",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Flying\nYou may cast this creature from your graveyard by paying {B}{B} and sacrificing two creatures rather than paying its mana cost.",
+      "role": "creature",
+      "tags": [
+        "graveyard_cast",
+        "evasion",
+        "recursion"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "acd8312a-1dd6-42eb-8908-51b85ceab6e2",
+      "scryfall_uri": "https://scryfall.com/card/scd/104/scourge-of-nel-toth?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/a/c/acd8312a-1dd6-42eb-8908-51b85ceab6e2.jpg?1674674884",
+        "normal": "https://cards.scryfall.io/normal/front/a/c/acd8312a-1dd6-42eb-8908-51b85ceab6e2.jpg?1674674884",
+        "large": "https://cards.scryfall.io/large/front/a/c/acd8312a-1dd6-42eb-8908-51b85ceab6e2.jpg?1674674884",
+        "png": "https://cards.scryfall.io/png/front/a/c/acd8312a-1dd6-42eb-8908-51b85ceab6e2.png?1674674884",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/a/c/acd8312a-1dd6-42eb-8908-51b85ceab6e2.jpg?1674674884",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/a/c/acd8312a-1dd6-42eb-8908-51b85ceab6e2.jpg?1674674884"
+      }
+    },
+    {
+      "name": "Liliana, Untouched by Death",
+      "qty": 1,
+      "mana_cost": "{2}{B}",
+      "cmc": 3,
+      "type_line": "Legendary Planeswalker — Liliana",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "+1: Mill three cards. If at least one Zombie card is milled this way, each opponent loses 2 life and you gain 2 life.\n−2: Target creature gets -X/-X until end of turn, where X is the number of Zombies you control.\n−3: You may cast Zombie spells from your graveyard this turn.",
+      "role": "planeswalker",
+      "tags": [
+        "self_mill",
+        "reanimate",
+        "anthem"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "462f8951-7305-4607-92af-92f2b866558d",
+      "scryfall_uri": "https://scryfall.com/card/scd/84/liliana-untouched-by-death?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/4/6/462f8951-7305-4607-92af-92f2b866558d.jpg?1674674711",
+        "normal": "https://cards.scryfall.io/normal/front/4/6/462f8951-7305-4607-92af-92f2b866558d.jpg?1674674711",
+        "large": "https://cards.scryfall.io/large/front/4/6/462f8951-7305-4607-92af-92f2b866558d.jpg?1674674711",
+        "png": "https://cards.scryfall.io/png/front/4/6/462f8951-7305-4607-92af-92f2b866558d.png?1674674711",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/4/6/462f8951-7305-4607-92af-92f2b866558d.jpg?1674674711",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/4/6/462f8951-7305-4607-92af-92f2b866558d.jpg?1674674711"
+      },
+      "loyalty": 3
+    },
+    {
+      "name": "Lazotep Plating",
+      "qty": 1,
+      "mana_cost": "{1}{U}",
+      "cmc": 2,
+      "type_line": "Instant",
+      "color_identity": [
+        "U"
+      ],
+      "oracle": "Amass Zombies 1. (Put a +1/+1 counter on an Army you control. It's also a Zombie. If you don't control an Army, create a 0/0 black Zombie Army creature token first.)\nYou and permanents you control gain hexproof until end of turn. (You and they can't be the targets of spells or abilities your opponents control.)",
+      "role": "instant",
+      "tags": [
+        "protection",
+        "amass",
+        "token_maker"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "2751f413-22bb-4aed-b196-225a6ba7c794",
+      "scryfall_uri": "https://scryfall.com/card/scd/57/lazotep-plating?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/2/7/2751f413-22bb-4aed-b196-225a6ba7c794.jpg?1674674469",
+        "normal": "https://cards.scryfall.io/normal/front/2/7/2751f413-22bb-4aed-b196-225a6ba7c794.jpg?1674674469",
+        "large": "https://cards.scryfall.io/large/front/2/7/2751f413-22bb-4aed-b196-225a6ba7c794.jpg?1674674469",
+        "png": "https://cards.scryfall.io/png/front/2/7/2751f413-22bb-4aed-b196-225a6ba7c794.png?1674674469",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/2/7/2751f413-22bb-4aed-b196-225a6ba7c794.jpg?1674674469",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/2/7/2751f413-22bb-4aed-b196-225a6ba7c794.jpg?1674674469"
+      }
+    },
+    {
+      "name": "Murder",
+      "qty": 1,
+      "mana_cost": "{1}{B}{B}",
+      "cmc": 3,
+      "type_line": "Instant",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Destroy target creature.",
+      "role": "instant",
+      "tags": [
+        "removal"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "f7139613-488b-496b-a21d-a577b1426e6f",
+      "scryfall_uri": "https://scryfall.com/card/scd/93/murder?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/f/7/f7139613-488b-496b-a21d-a577b1426e6f.jpg?1674674792",
+        "normal": "https://cards.scryfall.io/normal/front/f/7/f7139613-488b-496b-a21d-a577b1426e6f.jpg?1674674792",
+        "large": "https://cards.scryfall.io/large/front/f/7/f7139613-488b-496b-a21d-a577b1426e6f.jpg?1674674792",
+        "png": "https://cards.scryfall.io/png/front/f/7/f7139613-488b-496b-a21d-a577b1426e6f.png?1674674792",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/f/7/f7139613-488b-496b-a21d-a577b1426e6f.jpg?1674674792",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/f/7/f7139613-488b-496b-a21d-a577b1426e6f.jpg?1674674792"
+      }
+    },
+    {
+      "name": "Sinister Sabotage",
+      "qty": 1,
+      "mana_cost": "{1}{U}{B}",
+      "cmc": 3,
+      "type_line": "Instant",
+      "color_identity": [
+        "U",
+        "B"
+      ],
+      "oracle": "Counter target spell.\nSurveil 1. (Look at the top card of your library. You may put it into your graveyard.)",
+      "role": "instant",
+      "tags": [
+        "counterspell",
+        "self_mill"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "cd8bfe3c-2c47-4a42-bee8-e34619cdbd41",
+      "scryfall_uri": "https://scryfall.com/card/scd/60/sinister-sabotage?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/c/d/cd8bfe3c-2c47-4a42-bee8-e34619cdbd41.jpg?1674674496",
+        "normal": "https://cards.scryfall.io/normal/front/c/d/cd8bfe3c-2c47-4a42-bee8-e34619cdbd41.jpg?1674674496",
+        "large": "https://cards.scryfall.io/large/front/c/d/cd8bfe3c-2c47-4a42-bee8-e34619cdbd41.jpg?1674674496",
+        "png": "https://cards.scryfall.io/png/front/c/d/cd8bfe3c-2c47-4a42-bee8-e34619cdbd41.png?1674674496",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/c/d/cd8bfe3c-2c47-4a42-bee8-e34619cdbd41.jpg?1674674496",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/c/d/cd8bfe3c-2c47-4a42-bee8-e34619cdbd41.jpg?1674674496"
+      }
+    },
+    {
+      "name": "Undermine",
+      "qty": 1,
+      "mana_cost": "{1}{U}{B}",
+      "cmc": 3,
+      "type_line": "Instant",
+      "color_identity": [
+        "U",
+        "B"
+      ],
+      "oracle": "Counter target spell. Its controller loses 3 life.",
+      "role": "instant",
+      "tags": [
+        "counterspell",
+        "drain"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "5957446f-ff3a-4bbb-a498-c95bc52eda84",
+      "scryfall_uri": "https://scryfall.com/card/scd/254/undermine?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/5/9/5957446f-ff3a-4bbb-a498-c95bc52eda84.jpg?1762258074",
+        "normal": "https://cards.scryfall.io/normal/front/5/9/5957446f-ff3a-4bbb-a498-c95bc52eda84.jpg?1762258074",
+        "large": "https://cards.scryfall.io/large/front/5/9/5957446f-ff3a-4bbb-a498-c95bc52eda84.jpg?1762258074",
+        "png": "https://cards.scryfall.io/png/front/5/9/5957446f-ff3a-4bbb-a498-c95bc52eda84.png?1762258074",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/5/9/5957446f-ff3a-4bbb-a498-c95bc52eda84.jpg?1762258074",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/5/9/5957446f-ff3a-4bbb-a498-c95bc52eda84.jpg?1762258074"
+      }
+    },
+    {
+      "name": "Cruel Revival",
+      "qty": 1,
+      "mana_cost": "{3}{B}",
+      "cmc": 4,
+      "type_line": "Instant",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Destroy target non-Zombie creature. It can't be regenerated. Return up to one target Zombie card from your graveyard to your hand.",
+      "role": "instant",
+      "tags": [
+        "removal",
+        "recursion"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "1c710e19-4cfb-43a1-bd01-fc0007c7426e",
+      "scryfall_uri": "https://scryfall.com/card/scd/73/cruel-revival?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/1/c/1c710e19-4cfb-43a1-bd01-fc0007c7426e.jpg?1674674613",
+        "normal": "https://cards.scryfall.io/normal/front/1/c/1c710e19-4cfb-43a1-bd01-fc0007c7426e.jpg?1674674613",
+        "large": "https://cards.scryfall.io/large/front/1/c/1c710e19-4cfb-43a1-bd01-fc0007c7426e.jpg?1674674613",
+        "png": "https://cards.scryfall.io/png/front/1/c/1c710e19-4cfb-43a1-bd01-fc0007c7426e.png?1674674613",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/1/c/1c710e19-4cfb-43a1-bd01-fc0007c7426e.jpg?1674674613",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/1/c/1c710e19-4cfb-43a1-bd01-fc0007c7426e.jpg?1674674613"
+      }
+    },
+    {
+      "name": "Feed the Swarm",
+      "qty": 1,
+      "mana_cost": "{1}{B}",
+      "cmc": 2,
+      "type_line": "Sorcery",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Destroy target creature or enchantment an opponent controls. You lose life equal to that permanent's mana value.",
+      "role": "sorcery",
+      "tags": [
+        "removal",
+        "enchantment_removal"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "57a77cbc-cbe9-44b4-9651-6967a02c7e75",
+      "scryfall_uri": "https://scryfall.com/card/scd/77/feed-the-swarm?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/5/7/57a77cbc-cbe9-44b4-9651-6967a02c7e75.jpg?1674674647",
+        "normal": "https://cards.scryfall.io/normal/front/5/7/57a77cbc-cbe9-44b4-9651-6967a02c7e75.jpg?1674674647",
+        "large": "https://cards.scryfall.io/large/front/5/7/57a77cbc-cbe9-44b4-9651-6967a02c7e75.jpg?1674674647",
+        "png": "https://cards.scryfall.io/png/front/5/7/57a77cbc-cbe9-44b4-9651-6967a02c7e75.png?1674674647",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/5/7/57a77cbc-cbe9-44b4-9651-6967a02c7e75.jpg?1674674647",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/5/7/57a77cbc-cbe9-44b4-9651-6967a02c7e75.jpg?1674674647"
+      }
+    },
+    {
+      "name": "Pilfered Plans",
+      "qty": 1,
+      "mana_cost": "{1}{U}{B}",
+      "cmc": 3,
+      "type_line": "Sorcery",
+      "color_identity": [
+        "U",
+        "B"
+      ],
+      "oracle": "Target player mills two cards. Draw two cards.",
+      "role": "sorcery",
+      "tags": [
+        "card_draw",
+        "self_mill",
+        "opponent_mill"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "24834043-1739-4cb1-9ad5-64b560471a86",
+      "scryfall_uri": "https://scryfall.com/card/scd/238/pilfered-plans?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/2/4/24834043-1739-4cb1-9ad5-64b560471a86.jpg?1674675935",
+        "normal": "https://cards.scryfall.io/normal/front/2/4/24834043-1739-4cb1-9ad5-64b560471a86.jpg?1674675935",
+        "large": "https://cards.scryfall.io/large/front/2/4/24834043-1739-4cb1-9ad5-64b560471a86.jpg?1674675935",
+        "png": "https://cards.scryfall.io/png/front/2/4/24834043-1739-4cb1-9ad5-64b560471a86.png?1674675935",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/2/4/24834043-1739-4cb1-9ad5-64b560471a86.jpg?1674675935",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/2/4/24834043-1739-4cb1-9ad5-64b560471a86.jpg?1674675935"
+      }
+    },
+    {
+      "name": "Victimize",
+      "qty": 1,
+      "mana_cost": "{2}{B}",
+      "cmc": 3,
+      "type_line": "Sorcery",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Choose two target creature cards in your graveyard. Sacrifice a creature. If you do, return the chosen cards to the battlefield tapped.",
+      "role": "sorcery",
+      "tags": [
+        "reanimate"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "6f5e8449-f643-41b4-977f-45a6f62546d4",
+      "scryfall_uri": "https://scryfall.com/card/scd/118/victimize?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/6/f/6f5e8449-f643-41b4-977f-45a6f62546d4.jpg?1674674995",
+        "normal": "https://cards.scryfall.io/normal/front/6/f/6f5e8449-f643-41b4-977f-45a6f62546d4.jpg?1674674995",
+        "large": "https://cards.scryfall.io/large/front/6/f/6f5e8449-f643-41b4-977f-45a6f62546d4.jpg?1674674995",
+        "png": "https://cards.scryfall.io/png/front/6/f/6f5e8449-f643-41b4-977f-45a6f62546d4.png?1674674995",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/6/f/6f5e8449-f643-41b4-977f-45a6f62546d4.jpg?1674674995",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/6/f/6f5e8449-f643-41b4-977f-45a6f62546d4.jpg?1674674995"
+      }
+    },
+    {
+      "name": "Crippling Fear",
+      "qty": 1,
+      "mana_cost": "{3}{B}",
+      "cmc": 4,
+      "type_line": "Sorcery",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Choose a creature type. Creatures that aren't of the chosen type get -3/-3 until end of turn.",
+      "role": "sorcery",
+      "tags": [
+        "board_wipe",
+        "asymmetric"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "d74c3f9b-5df9-4d74-8c27-a2a9966bfe8c",
+      "scryfall_uri": "https://scryfall.com/card/scd/72/crippling-fear?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/d/7/d74c3f9b-5df9-4d74-8c27-a2a9966bfe8c.jpg?1674674603",
+        "normal": "https://cards.scryfall.io/normal/front/d/7/d74c3f9b-5df9-4d74-8c27-a2a9966bfe8c.jpg?1674674603",
+        "large": "https://cards.scryfall.io/large/front/d/7/d74c3f9b-5df9-4d74-8c27-a2a9966bfe8c.jpg?1674674603",
+        "png": "https://cards.scryfall.io/png/front/d/7/d74c3f9b-5df9-4d74-8c27-a2a9966bfe8c.png?1674674603",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/d/7/d74c3f9b-5df9-4d74-8c27-a2a9966bfe8c.jpg?1674674603",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/d/7/d74c3f9b-5df9-4d74-8c27-a2a9966bfe8c.jpg?1674674603"
+      }
+    },
+    {
+      "name": "Deep Analysis",
+      "qty": 1,
+      "mana_cost": "{4}{U}",
+      "cmc": 5,
+      "type_line": "Sorcery",
+      "color_identity": [
+        "U"
+      ],
+      "oracle": "Target player draws two cards.\nFlashback—{1}{U}, Pay 3 life. (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+      "role": "sorcery",
+      "tags": [
+        "card_draw",
+        "flashback"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "274ceb53-07a4-4def-bbbd-ac48ff4c7eec",
+      "scryfall_uri": "https://scryfall.com/card/scd/46/deep-analysis?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/2/7/274ceb53-07a4-4def-bbbd-ac48ff4c7eec.jpg?1674674390",
+        "normal": "https://cards.scryfall.io/normal/front/2/7/274ceb53-07a4-4def-bbbd-ac48ff4c7eec.jpg?1674674390",
+        "large": "https://cards.scryfall.io/large/front/2/7/274ceb53-07a4-4def-bbbd-ac48ff4c7eec.jpg?1674674390",
+        "png": "https://cards.scryfall.io/png/front/2/7/274ceb53-07a4-4def-bbbd-ac48ff4c7eec.png?1674674390",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/2/7/274ceb53-07a4-4def-bbbd-ac48ff4c7eec.jpg?1674674390",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/2/7/274ceb53-07a4-4def-bbbd-ac48ff4c7eec.jpg?1674674390"
+      }
+    },
+    {
+      "name": "Distant Melody",
+      "qty": 1,
+      "mana_cost": "{3}{U}",
+      "cmc": 4,
+      "type_line": "Sorcery",
+      "color_identity": [
+        "U"
+      ],
+      "oracle": "Choose a creature type. Draw a card for each permanent you control of that type.",
+      "role": "sorcery",
+      "tags": [
+        "card_draw",
+        "tribal_payoff"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "22f71933-5c7b-4e7c-b508-942f04657799",
+      "scryfall_uri": "https://scryfall.com/card/scd/48/distant-melody?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/2/2/22f71933-5c7b-4e7c-b508-942f04657799.jpg?1674674410",
+        "normal": "https://cards.scryfall.io/normal/front/2/2/22f71933-5c7b-4e7c-b508-942f04657799.jpg?1674674410",
+        "large": "https://cards.scryfall.io/large/front/2/2/22f71933-5c7b-4e7c-b508-942f04657799.jpg?1674674410",
+        "png": "https://cards.scryfall.io/png/front/2/2/22f71933-5c7b-4e7c-b508-942f04657799.png?1674674410",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/2/2/22f71933-5c7b-4e7c-b508-942f04657799.jpg?1674674410",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/2/2/22f71933-5c7b-4e7c-b508-942f04657799.jpg?1674674410"
+      }
+    },
+    {
+      "name": "Enter the God-Eternals",
+      "qty": 1,
+      "mana_cost": "{2}{U}{B}",
+      "cmc": 4,
+      "type_line": "Sorcery",
+      "color_identity": [
+        "U",
+        "B"
+      ],
+      "oracle": "Enter the God-Eternals deals 4 damage to target creature and you gain life equal to the damage dealt this way. Target player mills four cards. Amass Zombies 4. (Put four +1/+1 counters on an Army you control. It's also a Zombie. If you don't control an Army, create a 0/0 black Zombie Army creature token first.)",
+      "role": "sorcery",
+      "tags": [
+        "removal",
+        "lifegain",
+        "amass",
+        "token_maker"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "d1da08b8-08c2-44e8-874b-eb93b535e90b",
+      "scryfall_uri": "https://scryfall.com/card/scd/227/enter-the-god-eternals?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/d/1/d1da08b8-08c2-44e8-874b-eb93b535e90b.jpg?1674675850",
+        "normal": "https://cards.scryfall.io/normal/front/d/1/d1da08b8-08c2-44e8-874b-eb93b535e90b.jpg?1674675850",
+        "large": "https://cards.scryfall.io/large/front/d/1/d1da08b8-08c2-44e8-874b-eb93b535e90b.jpg?1674675850",
+        "png": "https://cards.scryfall.io/png/front/d/1/d1da08b8-08c2-44e8-874b-eb93b535e90b.png?1674675850",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/d/1/d1da08b8-08c2-44e8-874b-eb93b535e90b.jpg?1674675850",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/d/1/d1da08b8-08c2-44e8-874b-eb93b535e90b.jpg?1674675850"
+      }
+    },
+    {
+      "name": "Syphon Flesh",
+      "qty": 1,
+      "mana_cost": "{3}{B}",
+      "cmc": 4,
+      "type_line": "Sorcery",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Each other player sacrifices a creature. You create a 2/2 black Zombie creature token for each creature sacrificed this way.",
+      "role": "sorcery",
+      "tags": [
+        "edict",
+        "token_maker",
+        "removal"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "5ecbb2b5-2a9d-417e-a73d-9ab21c5308ea",
+      "scryfall_uri": "https://scryfall.com/card/scd/110/syphon-flesh?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/5/e/5ecbb2b5-2a9d-417e-a73d-9ab21c5308ea.jpg?1674674936",
+        "normal": "https://cards.scryfall.io/normal/front/5/e/5ecbb2b5-2a9d-417e-a73d-9ab21c5308ea.jpg?1674674936",
+        "large": "https://cards.scryfall.io/large/front/5/e/5ecbb2b5-2a9d-417e-a73d-9ab21c5308ea.jpg?1674674936",
+        "png": "https://cards.scryfall.io/png/front/5/e/5ecbb2b5-2a9d-417e-a73d-9ab21c5308ea.png?1674674936",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/5/e/5ecbb2b5-2a9d-417e-a73d-9ab21c5308ea.jpg?1674674936",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/5/e/5ecbb2b5-2a9d-417e-a73d-9ab21c5308ea.jpg?1674674936"
+      }
+    },
+    {
+      "name": "Zombie Apocalypse",
+      "qty": 1,
+      "mana_cost": "{3}{B}{B}",
+      "cmc": 5,
+      "type_line": "Sorcery",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Return all Zombie creature cards from your graveyard to the battlefield tapped, then destroy all Humans.",
+      "role": "sorcery",
+      "tags": [
+        "mass_reanimate",
+        "removal",
+        "wincon"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "31928e60-4758-4d84-ad0a-2a1634cabf39",
+      "scryfall_uri": "https://scryfall.com/card/scd/121/zombie-apocalypse?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/3/1/31928e60-4758-4d84-ad0a-2a1634cabf39.jpg?1773974873",
+        "normal": "https://cards.scryfall.io/normal/front/3/1/31928e60-4758-4d84-ad0a-2a1634cabf39.jpg?1773974873",
+        "large": "https://cards.scryfall.io/large/front/3/1/31928e60-4758-4d84-ad0a-2a1634cabf39.jpg?1773974873",
+        "png": "https://cards.scryfall.io/png/front/3/1/31928e60-4758-4d84-ad0a-2a1634cabf39.png?1773974873",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/3/1/31928e60-4758-4d84-ad0a-2a1634cabf39.jpg?1773974873",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/3/1/31928e60-4758-4d84-ad0a-2a1634cabf39.jpg?1773974873"
+      }
+    },
+    {
+      "name": "Necromantic Selection",
+      "qty": 1,
+      "mana_cost": "{5}{B}{B}",
+      "cmc": 7,
+      "type_line": "Sorcery",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Destroy all creatures, then return a creature card put into a graveyard this way to the battlefield under your control. It's a black Zombie in addition to its other colors and types. Exile Necromantic Selection.",
+      "role": "sorcery",
+      "tags": [
+        "board_wipe",
+        "reanimate"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "0710c560-3a40-4f4b-8dd1-e97a15e95dd5",
+      "scryfall_uri": "https://scryfall.com/card/scd/94/necromantic-selection?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/0/7/0710c560-3a40-4f4b-8dd1-e97a15e95dd5.jpg?1674674802",
+        "normal": "https://cards.scryfall.io/normal/front/0/7/0710c560-3a40-4f4b-8dd1-e97a15e95dd5.jpg?1674674802",
+        "large": "https://cards.scryfall.io/large/front/0/7/0710c560-3a40-4f4b-8dd1-e97a15e95dd5.jpg?1674674802",
+        "png": "https://cards.scryfall.io/png/front/0/7/0710c560-3a40-4f4b-8dd1-e97a15e95dd5.png?1674674802",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/0/7/0710c560-3a40-4f4b-8dd1-e97a15e95dd5.jpg?1674674802",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/0/7/0710c560-3a40-4f4b-8dd1-e97a15e95dd5.jpg?1674674802"
+      }
+    },
+    {
+      "name": "Necrotic Hex",
+      "qty": 1,
+      "mana_cost": "{5}{B}{B}",
+      "cmc": 7,
+      "type_line": "Sorcery",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Each player sacrifices six creatures of their choice. You create six tapped 2/2 black Zombie creature tokens.",
+      "role": "sorcery",
+      "tags": [
+        "board_wipe",
+        "removal",
+        "token_maker"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "a447bd2a-110c-46fa-97db-8b92aade1d1f",
+      "scryfall_uri": "https://scryfall.com/card/scd/95/necrotic-hex?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/a/4/a447bd2a-110c-46fa-97db-8b92aade1d1f.jpg?1674674809",
+        "normal": "https://cards.scryfall.io/normal/front/a/4/a447bd2a-110c-46fa-97db-8b92aade1d1f.jpg?1674674809",
+        "large": "https://cards.scryfall.io/large/front/a/4/a447bd2a-110c-46fa-97db-8b92aade1d1f.jpg?1674674809",
+        "png": "https://cards.scryfall.io/png/front/a/4/a447bd2a-110c-46fa-97db-8b92aade1d1f.png?1674674809",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/a/4/a447bd2a-110c-46fa-97db-8b92aade1d1f.jpg?1674674809",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/a/4/a447bd2a-110c-46fa-97db-8b92aade1d1f.jpg?1674674809"
+      }
+    },
+    {
+      "name": "Army of the Damned",
+      "qty": 1,
+      "mana_cost": "{5}{B}{B}{B}",
+      "cmc": 8,
+      "type_line": "Sorcery",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Create thirteen tapped 2/2 black Zombie creature tokens.\nFlashback {7}{B}{B}{B} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+      "role": "sorcery",
+      "tags": [
+        "token_maker",
+        "wincon",
+        "flashback"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "cd59d5ff-bba3-46fa-a963-f3dff49a2714",
+      "scryfall_uri": "https://scryfall.com/card/scd/68/army-of-the-damned?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/c/d/cd59d5ff-bba3-46fa-a963-f3dff49a2714.jpg?1674674566",
+        "normal": "https://cards.scryfall.io/normal/front/c/d/cd59d5ff-bba3-46fa-a963-f3dff49a2714.jpg?1674674566",
+        "large": "https://cards.scryfall.io/large/front/c/d/cd59d5ff-bba3-46fa-a963-f3dff49a2714.jpg?1674674566",
+        "png": "https://cards.scryfall.io/png/front/c/d/cd59d5ff-bba3-46fa-a963-f3dff49a2714.png?1674674566",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/c/d/cd59d5ff-bba3-46fa-a963-f3dff49a2714.jpg?1674674566",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/c/d/cd59d5ff-bba3-46fa-a963-f3dff49a2714.jpg?1674674566"
+      }
+    },
+    {
+      "name": "Sol Ring",
+      "qty": 1,
+      "mana_cost": "{1}",
+      "cmc": 1,
+      "type_line": "Artifact",
+      "color_identity": [],
+      "oracle": "{T}: Add {C}{C}.",
+      "role": "artifact",
+      "tags": [
+        "ramp"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "1b023575-4cb5-434f-92ef-d3b81aaa3c3e",
+      "scryfall_uri": "https://scryfall.com/card/scd/276/sol-ring?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/1/b/1b023575-4cb5-434f-92ef-d3b81aaa3c3e.jpg?1674676241",
+        "normal": "https://cards.scryfall.io/normal/front/1/b/1b023575-4cb5-434f-92ef-d3b81aaa3c3e.jpg?1674676241",
+        "large": "https://cards.scryfall.io/large/front/1/b/1b023575-4cb5-434f-92ef-d3b81aaa3c3e.jpg?1674676241",
+        "png": "https://cards.scryfall.io/png/front/1/b/1b023575-4cb5-434f-92ef-d3b81aaa3c3e.png?1674676241",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/1/b/1b023575-4cb5-434f-92ef-d3b81aaa3c3e.jpg?1674676241",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/1/b/1b023575-4cb5-434f-92ef-d3b81aaa3c3e.jpg?1674676241"
+      }
+    },
+    {
+      "name": "Wayfarer's Bauble",
+      "qty": 1,
+      "mana_cost": "{1}",
+      "cmc": 1,
+      "type_line": "Artifact",
+      "color_identity": [],
+      "oracle": "{2}, {T}, Sacrifice this artifact: Search your library for a basic land card, put that card onto the battlefield tapped, then shuffle.",
+      "role": "artifact",
+      "tags": [
+        "ramp"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "ef1f727a-79d3-42a6-aa20-fa55499a4979",
+      "scryfall_uri": "https://scryfall.com/card/scd/287/wayfarers-bauble?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/e/f/ef1f727a-79d3-42a6-aa20-fa55499a4979.jpg?1674676332",
+        "normal": "https://cards.scryfall.io/normal/front/e/f/ef1f727a-79d3-42a6-aa20-fa55499a4979.jpg?1674676332",
+        "large": "https://cards.scryfall.io/large/front/e/f/ef1f727a-79d3-42a6-aa20-fa55499a4979.jpg?1674676332",
+        "png": "https://cards.scryfall.io/png/front/e/f/ef1f727a-79d3-42a6-aa20-fa55499a4979.png?1674676332",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/e/f/ef1f727a-79d3-42a6-aa20-fa55499a4979.jpg?1674676332",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/e/f/ef1f727a-79d3-42a6-aa20-fa55499a4979.jpg?1674676332"
+      }
+    },
+    {
+      "name": "Arcane Signet",
+      "qty": 1,
+      "mana_cost": "{2}",
+      "cmc": 2,
+      "type_line": "Artifact",
+      "color_identity": [],
+      "oracle": "{T}: Add one mana of any color in your commander's color identity.",
+      "role": "artifact",
+      "tags": [
+        "ramp"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "02cb9420-fbfb-4123-a830-a992ff470db6",
+      "scryfall_uri": "https://scryfall.com/card/scd/257/arcane-signet?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/0/2/02cb9420-fbfb-4123-a830-a992ff470db6.jpg?1674676084",
+        "normal": "https://cards.scryfall.io/normal/front/0/2/02cb9420-fbfb-4123-a830-a992ff470db6.jpg?1674676084",
+        "large": "https://cards.scryfall.io/large/front/0/2/02cb9420-fbfb-4123-a830-a992ff470db6.jpg?1674676084",
+        "png": "https://cards.scryfall.io/png/front/0/2/02cb9420-fbfb-4123-a830-a992ff470db6.png?1674676084",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/0/2/02cb9420-fbfb-4123-a830-a992ff470db6.jpg?1674676084",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/0/2/02cb9420-fbfb-4123-a830-a992ff470db6.jpg?1674676084"
+      }
+    },
+    {
+      "name": "Dimir Signet",
+      "qty": 1,
+      "mana_cost": "{2}",
+      "cmc": 2,
+      "type_line": "Artifact",
+      "color_identity": [
+        "U",
+        "B"
+      ],
+      "oracle": "{1}, {T}: Add {U}{B}.",
+      "role": "artifact",
+      "tags": [
+        "ramp"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "47c621c7-6673-4a86-8f09-339d45fd5958",
+      "scryfall_uri": "https://scryfall.com/card/scd/263/dimir-signet?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/4/7/47c621c7-6673-4a86-8f09-339d45fd5958.jpg?1674676134",
+        "normal": "https://cards.scryfall.io/normal/front/4/7/47c621c7-6673-4a86-8f09-339d45fd5958.jpg?1674676134",
+        "large": "https://cards.scryfall.io/large/front/4/7/47c621c7-6673-4a86-8f09-339d45fd5958.jpg?1674676134",
+        "png": "https://cards.scryfall.io/png/front/4/7/47c621c7-6673-4a86-8f09-339d45fd5958.png?1674676134",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/4/7/47c621c7-6673-4a86-8f09-339d45fd5958.jpg?1674676134",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/4/7/47c621c7-6673-4a86-8f09-339d45fd5958.jpg?1674676134"
+      }
+    },
+    {
+      "name": "Talisman of Dominance",
+      "qty": 1,
+      "mana_cost": "{2}",
+      "cmc": 2,
+      "type_line": "Artifact",
+      "color_identity": [
+        "U",
+        "B"
+      ],
+      "oracle": "{T}: Add {C}.\n{T}: Add {U} or {B}. This artifact deals 1 damage to you.",
+      "role": "artifact",
+      "tags": [
+        "ramp"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "0a004432-2d0d-47df-b321-ce38d9aa1709",
+      "scryfall_uri": "https://scryfall.com/card/scd/280/talisman-of-dominance?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/0/a/0a004432-2d0d-47df-b321-ce38d9aa1709.jpg?1674676280",
+        "normal": "https://cards.scryfall.io/normal/front/0/a/0a004432-2d0d-47df-b321-ce38d9aa1709.jpg?1674676280",
+        "large": "https://cards.scryfall.io/large/front/0/a/0a004432-2d0d-47df-b321-ce38d9aa1709.jpg?1674676280",
+        "png": "https://cards.scryfall.io/png/front/0/a/0a004432-2d0d-47df-b321-ce38d9aa1709.png?1674676280",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/0/a/0a004432-2d0d-47df-b321-ce38d9aa1709.jpg?1674676280",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/0/a/0a004432-2d0d-47df-b321-ce38d9aa1709.jpg?1674676280"
+      }
+    },
+    {
+      "name": "Commander's Sphere",
+      "qty": 1,
+      "mana_cost": "{3}",
+      "cmc": 3,
+      "type_line": "Artifact",
+      "color_identity": [],
+      "oracle": "{T}: Add one mana of any color in your commander's color identity.\nSacrifice this artifact: Draw a card.",
+      "role": "artifact",
+      "tags": [
+        "ramp",
+        "card_draw"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "686b4c7f-5b42-4625-8ff9-782795eec264",
+      "scryfall_uri": "https://scryfall.com/card/scd/261/commanders-sphere?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/6/8/686b4c7f-5b42-4625-8ff9-782795eec264.jpg?1674676118",
+        "normal": "https://cards.scryfall.io/normal/front/6/8/686b4c7f-5b42-4625-8ff9-782795eec264.jpg?1674676118",
+        "large": "https://cards.scryfall.io/large/front/6/8/686b4c7f-5b42-4625-8ff9-782795eec264.jpg?1674676118",
+        "png": "https://cards.scryfall.io/png/front/6/8/686b4c7f-5b42-4625-8ff9-782795eec264.png?1674676118",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/6/8/686b4c7f-5b42-4625-8ff9-782795eec264.jpg?1674676118",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/6/8/686b4c7f-5b42-4625-8ff9-782795eec264.jpg?1674676118"
+      }
+    },
+    {
+      "name": "Heraldic Banner",
+      "qty": 1,
+      "mana_cost": "{3}",
+      "cmc": 3,
+      "type_line": "Artifact",
+      "color_identity": [],
+      "oracle": "As this artifact enters, choose a color.\nCreatures you control of the chosen color get +1/+0.\n{T}: Add one mana of the chosen color.",
+      "role": "artifact",
+      "tags": [
+        "ramp",
+        "anthem"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "2199a8ad-0955-45df-8d74-77be2c40385b",
+      "scryfall_uri": "https://scryfall.com/card/scd/267/heraldic-banner?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/2/1/2199a8ad-0955-45df-8d74-77be2c40385b.jpg?1674676166",
+        "normal": "https://cards.scryfall.io/normal/front/2/1/2199a8ad-0955-45df-8d74-77be2c40385b.jpg?1674676166",
+        "large": "https://cards.scryfall.io/large/front/2/1/2199a8ad-0955-45df-8d74-77be2c40385b.jpg?1674676166",
+        "png": "https://cards.scryfall.io/png/front/2/1/2199a8ad-0955-45df-8d74-77be2c40385b.png?1674676166",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/2/1/2199a8ad-0955-45df-8d74-77be2c40385b.jpg?1674676166",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/2/1/2199a8ad-0955-45df-8d74-77be2c40385b.jpg?1674676166"
+      }
+    },
+    {
+      "name": "Unstable Obelisk",
+      "qty": 1,
+      "mana_cost": "{3}",
+      "cmc": 3,
+      "type_line": "Artifact",
+      "color_identity": [],
+      "oracle": "{T}: Add {C}.\n{7}, {T}, Sacrifice this artifact: Destroy target permanent.",
+      "role": "artifact",
+      "tags": [
+        "ramp",
+        "removal"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "9a9df1f7-38e2-4802-b379-d1e6d0ad4ec4",
+      "scryfall_uri": "https://scryfall.com/card/scd/286/unstable-obelisk?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/9/a/9a9df1f7-38e2-4802-b379-d1e6d0ad4ec4.jpg?1674676324",
+        "normal": "https://cards.scryfall.io/normal/front/9/a/9a9df1f7-38e2-4802-b379-d1e6d0ad4ec4.jpg?1674676324",
+        "large": "https://cards.scryfall.io/large/front/9/a/9a9df1f7-38e2-4802-b379-d1e6d0ad4ec4.jpg?1674676324",
+        "png": "https://cards.scryfall.io/png/front/9/a/9a9df1f7-38e2-4802-b379-d1e6d0ad4ec4.png?1674676324",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/9/a/9a9df1f7-38e2-4802-b379-d1e6d0ad4ec4.jpg?1674676324",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/9/a/9a9df1f7-38e2-4802-b379-d1e6d0ad4ec4.jpg?1674676324"
+      }
+    },
+    {
+      "name": "Grimoire of the Dead",
+      "qty": 1,
+      "mana_cost": "{4}",
+      "cmc": 4,
+      "type_line": "Legendary Artifact",
+      "color_identity": [],
+      "oracle": "{1}, {T}, Discard a card: Put a study counter on Grimoire of the Dead.\n{T}, Remove three study counters from Grimoire of the Dead and sacrifice it: Put all creature cards from all graveyards onto the battlefield under your control. They're black Zombies in addition to their other colors and types.",
+      "role": "artifact",
+      "tags": [
+        "mass_reanimate",
+        "wincon"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "b1faa0cd-3556-4664-90d3-76ae5c736f5b",
+      "scryfall_uri": "https://scryfall.com/card/scd/265/grimoire-of-the-dead?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/b/1/b1faa0cd-3556-4664-90d3-76ae5c736f5b.jpg?1674676150",
+        "normal": "https://cards.scryfall.io/normal/front/b/1/b1faa0cd-3556-4664-90d3-76ae5c736f5b.jpg?1674676150",
+        "large": "https://cards.scryfall.io/large/front/b/1/b1faa0cd-3556-4664-90d3-76ae5c736f5b.jpg?1674676150",
+        "png": "https://cards.scryfall.io/png/front/b/1/b1faa0cd-3556-4664-90d3-76ae5c736f5b.png?1674676150",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/b/1/b1faa0cd-3556-4664-90d3-76ae5c736f5b.jpg?1674676150",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/b/1/b1faa0cd-3556-4664-90d3-76ae5c736f5b.jpg?1674676150"
+      }
+    },
+    {
+      "name": "Vampiric Rites",
+      "qty": 1,
+      "mana_cost": "{1}{B}",
+      "cmc": 2,
+      "type_line": "Enchantment",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "{1}{B}, Sacrifice a creature: You gain 1 life and draw a card.",
+      "role": "enchantment",
+      "tags": [
+        "sac_outlet",
+        "card_draw",
+        "lifegain"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "da2e2548-a6ab-4968-8fb3-c9b212443a81",
+      "scryfall_uri": "https://scryfall.com/card/scd/116/vampiric-rites?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/d/a/da2e2548-a6ab-4968-8fb3-c9b212443a81.jpg?1674674987",
+        "normal": "https://cards.scryfall.io/normal/front/d/a/da2e2548-a6ab-4968-8fb3-c9b212443a81.jpg?1674674987",
+        "large": "https://cards.scryfall.io/large/front/d/a/da2e2548-a6ab-4968-8fb3-c9b212443a81.jpg?1674674987",
+        "png": "https://cards.scryfall.io/png/front/d/a/da2e2548-a6ab-4968-8fb3-c9b212443a81.png?1674674987",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/d/a/da2e2548-a6ab-4968-8fb3-c9b212443a81.jpg?1674674987",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/d/a/da2e2548-a6ab-4968-8fb3-c9b212443a81.jpg?1674674987"
+      }
+    },
+    {
+      "name": "Curse of Disturbance",
+      "qty": 1,
+      "mana_cost": "{3}{B}",
+      "cmc": 4,
+      "type_line": "Enchantment — Aura Curse",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Enchant player\nWhenever enchanted player is attacked, create a 2/2 black Zombie creature token. Each opponent attacking that player does the same.",
+      "role": "enchantment",
+      "tags": [
+        "token_maker",
+        "political"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "f8ca82ce-64f8-4e52-b8d9-aec6acb562f9",
+      "scryfall_uri": "https://scryfall.com/card/scd/74/curse-of-disturbance?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/f/8/f8ca82ce-64f8-4e52-b8d9-aec6acb562f9.jpg?1674674622",
+        "normal": "https://cards.scryfall.io/normal/front/f/8/f8ca82ce-64f8-4e52-b8d9-aec6acb562f9.jpg?1674674622",
+        "large": "https://cards.scryfall.io/large/front/f/8/f8ca82ce-64f8-4e52-b8d9-aec6acb562f9.jpg?1674674622",
+        "png": "https://cards.scryfall.io/png/front/f/8/f8ca82ce-64f8-4e52-b8d9-aec6acb562f9.png?1674674622",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/f/8/f8ca82ce-64f8-4e52-b8d9-aec6acb562f9.jpg?1674674622",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/f/8/f8ca82ce-64f8-4e52-b8d9-aec6acb562f9.jpg?1674674622"
+      }
+    },
+    {
+      "name": "Liliana's Mastery",
+      "qty": 1,
+      "mana_cost": "{3}{B}{B}",
+      "cmc": 5,
+      "type_line": "Enchantment",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Zombies you control get +1/+1.\nWhen this enchantment enters, create two 2/2 black Zombie creature tokens.",
+      "role": "enchantment",
+      "tags": [
+        "token_maker",
+        "anthem",
+        "lord"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "99833a13-cc77-4fa3-ae3e-def47a30e944",
+      "scryfall_uri": "https://scryfall.com/card/scd/86/lilianas-mastery?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/9/9/99833a13-cc77-4fa3-ae3e-def47a30e944.jpg?1674674730",
+        "normal": "https://cards.scryfall.io/normal/front/9/9/99833a13-cc77-4fa3-ae3e-def47a30e944.jpg?1674674730",
+        "large": "https://cards.scryfall.io/large/front/9/9/99833a13-cc77-4fa3-ae3e-def47a30e944.jpg?1674674730",
+        "png": "https://cards.scryfall.io/png/front/9/9/99833a13-cc77-4fa3-ae3e-def47a30e944.png?1674674730",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/9/9/99833a13-cc77-4fa3-ae3e-def47a30e944.jpg?1674674730",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/9/9/99833a13-cc77-4fa3-ae3e-def47a30e944.jpg?1674674730"
+      }
+    },
+    {
+      "name": "Open the Graves",
+      "qty": 1,
+      "mana_cost": "{3}{B}",
+      "cmc": 4,
+      "type_line": "Enchantment",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "Whenever a nontoken creature you control dies, create a 2/2 black Zombie creature token.",
+      "role": "enchantment",
+      "tags": [
+        "token_maker",
+        "death_trigger",
+        "engine"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "11fedd76-ee35-4a17-8cdb-684414783df9",
+      "scryfall_uri": "https://scryfall.com/card/scd/97/open-the-graves?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/1/1/11fedd76-ee35-4a17-8cdb-684414783df9.jpg?1674674826",
+        "normal": "https://cards.scryfall.io/normal/front/1/1/11fedd76-ee35-4a17-8cdb-684414783df9.jpg?1674674826",
+        "large": "https://cards.scryfall.io/large/front/1/1/11fedd76-ee35-4a17-8cdb-684414783df9.jpg?1674674826",
+        "png": "https://cards.scryfall.io/png/front/1/1/11fedd76-ee35-4a17-8cdb-684414783df9.png?1674674826",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/1/1/11fedd76-ee35-4a17-8cdb-684414783df9.jpg?1674674826",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/1/1/11fedd76-ee35-4a17-8cdb-684414783df9.jpg?1674674826"
+      }
+    },
+    {
+      "name": "Choked Estuary",
+      "qty": 1,
+      "type_line": "Land",
+      "color_identity": [
+        "U",
+        "B"
+      ],
+      "oracle": "As this land enters, you may reveal an Island or Swamp card from your hand. If you don't, this land enters tapped.\n{T}: Add {U} or {B}.",
+      "role": "land",
+      "tags": [
+        "dual_land"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "821e7025-e7bf-49eb-b35f-8bfee5663535",
+      "scryfall_uri": "https://scryfall.com/card/scd/293/choked-estuary?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/8/2/821e7025-e7bf-49eb-b35f-8bfee5663535.jpg?1674676382",
+        "normal": "https://cards.scryfall.io/normal/front/8/2/821e7025-e7bf-49eb-b35f-8bfee5663535.jpg?1674676382",
+        "large": "https://cards.scryfall.io/large/front/8/2/821e7025-e7bf-49eb-b35f-8bfee5663535.jpg?1674676382",
+        "png": "https://cards.scryfall.io/png/front/8/2/821e7025-e7bf-49eb-b35f-8bfee5663535.png?1674676382",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/8/2/821e7025-e7bf-49eb-b35f-8bfee5663535.jpg?1674676382",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/8/2/821e7025-e7bf-49eb-b35f-8bfee5663535.jpg?1674676382"
+      }
+    },
+    {
+      "name": "Command Tower",
+      "qty": 1,
+      "type_line": "Land",
+      "color_identity": [],
+      "oracle": "{T}: Add one mana of any color in your commander's color identity.",
+      "role": "land",
+      "tags": [
+        "dual_land",
+        "fixing"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "cae0c9e0-3be9-4151-9d59-658a032c30e9",
+      "scryfall_uri": "https://scryfall.com/card/scd/297/command-tower?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/c/a/cae0c9e0-3be9-4151-9d59-658a032c30e9.jpg?1674676405",
+        "normal": "https://cards.scryfall.io/normal/front/c/a/cae0c9e0-3be9-4151-9d59-658a032c30e9.jpg?1674676405",
+        "large": "https://cards.scryfall.io/large/front/c/a/cae0c9e0-3be9-4151-9d59-658a032c30e9.jpg?1674676405",
+        "png": "https://cards.scryfall.io/png/front/c/a/cae0c9e0-3be9-4151-9d59-658a032c30e9.png?1674676405",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/c/a/cae0c9e0-3be9-4151-9d59-658a032c30e9.jpg?1674676405",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/c/a/cae0c9e0-3be9-4151-9d59-658a032c30e9.jpg?1674676405"
+      }
+    },
+    {
+      "name": "Dismal Backwater",
+      "qty": 1,
+      "type_line": "Land",
+      "color_identity": [
+        "U",
+        "B"
+      ],
+      "oracle": "This land enters tapped.\nWhen this land enters, you gain 1 life.\n{T}: Add {U} or {B}.",
+      "role": "land",
+      "tags": [
+        "dual_land",
+        "lifegain"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "db659c77-8452-4364-9195-7701cefe5415",
+      "scryfall_uri": "https://scryfall.com/card/scd/298/dismal-backwater?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/d/b/db659c77-8452-4364-9195-7701cefe5415.jpg?1674676413",
+        "normal": "https://cards.scryfall.io/normal/front/d/b/db659c77-8452-4364-9195-7701cefe5415.jpg?1674676413",
+        "large": "https://cards.scryfall.io/large/front/d/b/db659c77-8452-4364-9195-7701cefe5415.jpg?1674676413",
+        "png": "https://cards.scryfall.io/png/front/d/b/db659c77-8452-4364-9195-7701cefe5415.png?1674676413",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/d/b/db659c77-8452-4364-9195-7701cefe5415.jpg?1674676413",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/d/b/db659c77-8452-4364-9195-7701cefe5415.jpg?1674676413"
+      }
+    },
+    {
+      "name": "Island",
+      "qty": 13,
+      "type_line": "Basic Land — Island",
+      "color_identity": [
+        "U"
+      ],
+      "oracle": "({T}: Add {U}.)",
+      "role": "land",
+      "tags": [
+        "basic"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "e3de0391-c658-4dab-bef1-2aaf4eae7720",
+      "scryfall_uri": "https://scryfall.com/card/scd/337/island?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/e/3/e3de0391-c658-4dab-bef1-2aaf4eae7720.jpg?1674676707",
+        "normal": "https://cards.scryfall.io/normal/front/e/3/e3de0391-c658-4dab-bef1-2aaf4eae7720.jpg?1674676707",
+        "large": "https://cards.scryfall.io/large/front/e/3/e3de0391-c658-4dab-bef1-2aaf4eae7720.jpg?1674676707",
+        "png": "https://cards.scryfall.io/png/front/e/3/e3de0391-c658-4dab-bef1-2aaf4eae7720.png?1674676707",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/e/3/e3de0391-c658-4dab-bef1-2aaf4eae7720.jpg?1674676707",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/e/3/e3de0391-c658-4dab-bef1-2aaf4eae7720.jpg?1674676707"
+      }
+    },
+    {
+      "name": "Jwar Isle Refuge",
+      "qty": 1,
+      "type_line": "Land",
+      "color_identity": [
+        "U",
+        "B"
+      ],
+      "oracle": "This land enters tapped.\nWhen this land enters, you gain 1 life.\n{T}: Add {U} or {B}.",
+      "role": "land",
+      "tags": [
+        "dual_land",
+        "lifegain"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "58da70cf-4e85-425c-9439-a15e6719718c",
+      "scryfall_uri": "https://scryfall.com/card/scd/306/jwar-isle-refuge?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/5/8/58da70cf-4e85-425c-9439-a15e6719718c.jpg?1674676482",
+        "normal": "https://cards.scryfall.io/normal/front/5/8/58da70cf-4e85-425c-9439-a15e6719718c.jpg?1674676482",
+        "large": "https://cards.scryfall.io/large/front/5/8/58da70cf-4e85-425c-9439-a15e6719718c.jpg?1674676482",
+        "png": "https://cards.scryfall.io/png/front/5/8/58da70cf-4e85-425c-9439-a15e6719718c.png?1674676482",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/5/8/58da70cf-4e85-425c-9439-a15e6719718c.jpg?1674676482",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/5/8/58da70cf-4e85-425c-9439-a15e6719718c.jpg?1674676482"
+      }
+    },
+    {
+      "name": "Salt Marsh",
+      "qty": 1,
+      "type_line": "Land",
+      "color_identity": [
+        "U",
+        "B"
+      ],
+      "oracle": "This land enters tapped.\n{T}: Add {U} or {B}.",
+      "role": "land",
+      "tags": [
+        "dual_land"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "a25b7167-468e-4515-8dbf-52a9a4d11287",
+      "scryfall_uri": "https://scryfall.com/card/scd/316/salt-marsh?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/a/2/a25b7167-468e-4515-8dbf-52a9a4d11287.jpg?1673570594",
+        "normal": "https://cards.scryfall.io/normal/front/a/2/a25b7167-468e-4515-8dbf-52a9a4d11287.jpg?1673570594",
+        "large": "https://cards.scryfall.io/large/front/a/2/a25b7167-468e-4515-8dbf-52a9a4d11287.jpg?1673570594",
+        "png": "https://cards.scryfall.io/png/front/a/2/a25b7167-468e-4515-8dbf-52a9a4d11287.png?1673570594",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/a/2/a25b7167-468e-4515-8dbf-52a9a4d11287.jpg?1673570594",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/a/2/a25b7167-468e-4515-8dbf-52a9a4d11287.jpg?1673570594"
+      }
+    },
+    {
+      "name": "Submerged Boneyard",
+      "qty": 1,
+      "type_line": "Land",
+      "color_identity": [
+        "U",
+        "B"
+      ],
+      "oracle": "This land enters tapped.\n{T}: Add {U} or {B}.",
+      "role": "land",
+      "tags": [
+        "dual_land"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "a13b5d2a-a75e-431e-94aa-896d4ba63890",
+      "scryfall_uri": "https://scryfall.com/card/scd/321/submerged-boneyard?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/a/1/a13b5d2a-a75e-431e-94aa-896d4ba63890.jpg?1674676582",
+        "normal": "https://cards.scryfall.io/normal/front/a/1/a13b5d2a-a75e-431e-94aa-896d4ba63890.jpg?1674676582",
+        "large": "https://cards.scryfall.io/large/front/a/1/a13b5d2a-a75e-431e-94aa-896d4ba63890.jpg?1674676582",
+        "png": "https://cards.scryfall.io/png/front/a/1/a13b5d2a-a75e-431e-94aa-896d4ba63890.png?1674676582",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/a/1/a13b5d2a-a75e-431e-94aa-896d4ba63890.jpg?1674676582",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/a/1/a13b5d2a-a75e-431e-94aa-896d4ba63890.jpg?1674676582"
+      }
+    },
+    {
+      "name": "Sunken Hollow",
+      "qty": 1,
+      "type_line": "Land — Island Swamp",
+      "color_identity": [
+        "U",
+        "B"
+      ],
+      "oracle": "({T}: Add {U} or {B}.)\nThis land enters tapped unless you control two or more basic lands.",
+      "role": "land",
+      "tags": [
+        "dual_land",
+        "battle_land"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "5e708530-7108-4e47-844c-896389be6162",
+      "scryfall_uri": "https://scryfall.com/card/scd/322/sunken-hollow?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/5/e/5e708530-7108-4e47-844c-896389be6162.jpg?1674676591",
+        "normal": "https://cards.scryfall.io/normal/front/5/e/5e708530-7108-4e47-844c-896389be6162.jpg?1674676591",
+        "large": "https://cards.scryfall.io/large/front/5/e/5e708530-7108-4e47-844c-896389be6162.jpg?1674676591",
+        "png": "https://cards.scryfall.io/png/front/5/e/5e708530-7108-4e47-844c-896389be6162.png?1674676591",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/5/e/5e708530-7108-4e47-844c-896389be6162.jpg?1674676591",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/5/e/5e708530-7108-4e47-844c-896389be6162.jpg?1674676591"
+      }
+    },
+    {
+      "name": "Swamp",
+      "qty": 18,
+      "type_line": "Basic Land — Swamp",
+      "color_identity": [
+        "B"
+      ],
+      "oracle": "({T}: Add {B}.)",
+      "role": "land",
+      "tags": [
+        "basic"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "feb9faf5-8f7b-4d0d-a3ca-963832e7f711",
+      "scryfall_uri": "https://scryfall.com/card/scd/341/swamp?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/f/e/feb9faf5-8f7b-4d0d-a3ca-963832e7f711.jpg?1674676741",
+        "normal": "https://cards.scryfall.io/normal/front/f/e/feb9faf5-8f7b-4d0d-a3ca-963832e7f711.jpg?1674676741",
+        "large": "https://cards.scryfall.io/large/front/f/e/feb9faf5-8f7b-4d0d-a3ca-963832e7f711.jpg?1674676741",
+        "png": "https://cards.scryfall.io/png/front/f/e/feb9faf5-8f7b-4d0d-a3ca-963832e7f711.png?1674676741",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/f/e/feb9faf5-8f7b-4d0d-a3ca-963832e7f711.jpg?1674676741",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/f/e/feb9faf5-8f7b-4d0d-a3ca-963832e7f711.jpg?1674676741"
+      }
+    },
+    {
+      "name": "Temple of Deceit",
+      "qty": 1,
+      "type_line": "Land",
+      "color_identity": [
+        "U",
+        "B"
+      ],
+      "oracle": "This land enters tapped.\nWhen this land enters, scry 1. (Look at the top card of your library. You may put that card on the bottom.)\n{T}: Add {U} or {B}.",
+      "role": "land",
+      "tags": [
+        "dual_land",
+        "filtering"
+      ],
+      "set_code": "SCD",
+      "set_name": "Starter Commander Decks",
+      "scryfall_id": "5f94415c-369f-4ebd-8e6a-f027ede114e8",
+      "scryfall_uri": "https://scryfall.com/card/scd/324/temple-of-deceit?utm_source=api",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/5/f/5f94415c-369f-4ebd-8e6a-f027ede114e8.jpg?1674676607",
+        "normal": "https://cards.scryfall.io/normal/front/5/f/5f94415c-369f-4ebd-8e6a-f027ede114e8.jpg?1674676607",
+        "large": "https://cards.scryfall.io/large/front/5/f/5f94415c-369f-4ebd-8e6a-f027ede114e8.jpg?1674676607",
+        "png": "https://cards.scryfall.io/png/front/5/f/5f94415c-369f-4ebd-8e6a-f027ede114e8.png?1674676607",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/5/f/5f94415c-369f-4ebd-8e6a-f027ede114e8.jpg?1674676607",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/5/f/5f94415c-369f-4ebd-8e6a-f027ede114e8.jpg?1674676607"
+      }
+    }
+  ],
+  "synergy_clusters": {
+    "self_mill_engine": [
+      "Gisa and Geralf, Necromancer's Duo",
+      "Mire Triton",
+      "Sinister Sabotage",
+      "Pilfered Plans",
+      "Liliana, Untouched by Death",
+      "Deep Analysis (flashback desde graveyard)"
+    ],
+    "graveyard_payoffs": [
+      "Unbreathing Horde",
+      "Lotleth Giant",
+      "Havengul Lich",
+      "Gravespawn Sovereign",
+      "Zombie Apocalypse",
+      "Necromantic Selection",
+      "Grimoire of the Dead",
+      "Scourge of Nel Toth",
+      "Cruel Revival",
+      "Victimize"
+    ],
+    "death_triggers": [
+      "Undead Augur",
+      "Midnight Reaper",
+      "Diregraf Captain",
+      "Vengeful Dead",
+      "Vela the Night-Clad",
+      "Open the Graves"
+    ],
+    "lords_anthems": [
+      "Cemetery Reaper",
+      "Diregraf Captain",
+      "Eternal Skylord",
+      "Gleaming Overseer",
+      "Lord of the Accursed",
+      "Liliana's Mastery"
+    ],
+    "token_makers": [
+      "Lazotep Reaver",
+      "Liliana's Devotee",
+      "Vizier of the Scorpion",
+      "Josu Vess, Lich Knight",
+      "Overseer of the Damned",
+      "Syphon Flesh",
+      "Necrotic Hex",
+      "Army of the Damned",
+      "Curse of Disturbance",
+      "Liliana's Mastery",
+      "Open the Graves",
+      "Enter the God-Eternals",
+      "Lazotep Plating"
+    ],
+    "drain_wincons": [
+      "Gray Merchant of Asphodel",
+      "Lotleth Giant",
+      "Vengeful Dead",
+      "Diregraf Captain",
+      "Vela the Night-Clad",
+      "Spark Reaper",
+      "Loyal Subordinate"
+    ],
+    "removal_package": [
+      "Murder",
+      "Cruel Revival",
+      "Feed the Swarm",
+      "Enter the God-Eternals",
+      "Sinister Sabotage",
+      "Undermine",
+      "Fleshbag Marauder",
+      "Syphon Flesh",
+      "Crippling Fear",
+      "Necromantic Selection",
+      "Necrotic Hex",
+      "Overseer of the Damned",
+      "Unstable Obelisk"
+    ],
+    "ramp_package": [
+      "Sol Ring",
+      "Wayfarer's Bauble",
+      "Arcane Signet",
+      "Dimir Signet",
+      "Talisman of Dominance",
+      "Commander's Sphere",
+      "Heraldic Banner"
+    ]
+  },
+  "notes": [
+    "Oracle text está transcrito según el texto del precon (SCD 2022). Para arbitraje de reglas exacto consulta Scryfall.",
+    "El mazo tiene 39 tierras (13 Islands + 18 Swamps + 8 nonbasics) y curva alta (varios CMC 5-8); el self-mill busca convertir descarte en valor.",
+    "Sinergias clave: muerte de Zombi → robar carta (Undead Augur, Midnight Reaper) y drenar vida (Vengeful Dead, Diregraf Captain). Combinar con Open the Graves / Liliana's Mastery genera bucles.",
+    "El comandante permite lanzar 1 hechizo de Zombi del cementerio por turno, así que el self-mill es ramp virtual de cartas en mano."
+  ]
+}
